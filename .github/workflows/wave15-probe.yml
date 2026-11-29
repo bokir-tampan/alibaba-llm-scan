@@ -1,0 +1,58 @@
+name: wave15-probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7]
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wave15
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: pip install -q aiohttp
+
+      - name: Unpack chunk
+        run: tar xzf w15/w15_0${{ matrix.shard }}.tgz
+
+      - name: Probe /v1/models
+        env:
+          CONC: "400"
+          TO: "2.0"
+        run: python3 probe_fast.py w15_0${{ matrix.shard }} wave15_hits_${{ matrix.shard }}.jsonl
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: w15-hits-${{ matrix.shard }}
+          path: wave15_hits_${{ matrix.shard }}.jsonl
+          if-no-files-found: ignore
+
+      - name: Commit results to wave15 branch
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          BR="wave15"
+          mkdir -p w15_art/w15-${{ matrix.shard }}
+          cp wave15_hits_${{ matrix.shard }}.jsonl w15_art/w15-${{ matrix.shard }}/ || true
+          for i in 1 2 3 4 5 6 7 8; do
+            git pull --rebase origin "$BR" && \
+            git add w15_art/w15-${{ matrix.shard }} && \
+            (git diff --cached --quiet || git commit -m "wave15 shard ${{ matrix.shard }} hits") && \
+            git push origin "HEAD:$BR" && break || sleep $((RANDOM % 25 + 5))
+          done
