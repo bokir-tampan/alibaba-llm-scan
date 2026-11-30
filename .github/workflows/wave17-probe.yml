@@ -2,6 +2,9 @@ name: wave17-probe
 
 on:
   workflow_dispatch:
+  push:
+    branches: [wave17]
+    paths: ['TRIGGER-wave17.txt']
 
 permissions:
   contents: write
