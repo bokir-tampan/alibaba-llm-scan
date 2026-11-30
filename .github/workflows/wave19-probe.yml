@@ -1,0 +1,64 @@
+name: wave19-fullsweep
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wave19
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: pip install -q aiohttp
+
+      - name: Full sweep shard ${{ matrix.shard }}
+        env:
+          SHARD: ${{ matrix.shard }}
+          SHARDS: "20"
+          PORTS: "8000,8080,11434"
+          PREFIX_JSON: "cn_prefixes.json"
+          CONC: "800"
+          TO: "1.2"
+          OUT: "w19_hits_${{ matrix.shard }}.jsonl"
+        run: python3 gen_probe.py
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: w19-${{ matrix.shard }}
+          path: |
+            w19_hits_${{ matrix.shard }}.jsonl
+            w19_hits_${{ matrix.shard }}.jsonl.locked
+          if-no-files-found: ignore
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          BR="wave19"
+          mkdir -p w19_art/w19-${{ matrix.shard }}
+          cp w19_hits_${{ matrix.shard }}.jsonl w19_art/w19-${{ matrix.shard }}/ 2>/dev/null || true
+          cp w19_hits_${{ matrix.shard }}.jsonl.locked w19_art/w19-${{ matrix.shard }}/ 2>/dev/null || true
+          for i in 1 2 3 4 5 6 7 8; do
+            git pull --rebase origin "$BR" && \
+            git add w19_art/w19-${{ matrix.shard }} && \
+            (git diff --cached --quiet || git commit -m "wave19 shard ${{ matrix.shard }}") && \
+            git push origin "HEAD:$BR" && break || sleep $((RANDOM % 25 + 5))
+          done
