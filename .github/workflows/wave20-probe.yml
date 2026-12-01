@@ -1,0 +1,64 @@
+name: wave20-probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wave20
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: pip install -q aiohttp
+
+      - name: Sweep port belum-discsn shard ${{ matrix.shard }}
+        env:
+          SHARD: ${{ matrix.shard }}
+          SHARDS: "20"
+          PORTS: "11437,11438,11439"
+          PREFIX_JSON: "cn_prefixes.json"
+          CONC: "800"
+          TO: "1.2"
+          OUT: "w20_hits_${{ matrix.shard }}.jsonl"
+        run: python3 gen_probe.py
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: w20-${{ matrix.shard }}
+          path: |
+            w20_hits_${{ matrix.shard }}.jsonl
+            w20_hits_${{ matrix.shard }}.jsonl.locked
+          if-no-files-found: ignore
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          BR="wave20"
+          mkdir -p w20_art/w20-${{ matrix.shard }}
+          cp w20_hits_${{ matrix.shard }}.jsonl w20_art/w20-${{ matrix.shard }}/ 2>/dev/null || true
+          cp w20_hits_${{ matrix.shard }}.jsonl.locked w20_art/w20-${{ matrix.shard }}/ 2>/dev/null || true
+          for i in 1 2 3 4 5 6 7 8; do
+            git pull --rebase origin "$BR" && \
+            git add w20_art/w20-${{ matrix.shard }} && \
+            (git diff --cached --quiet || git commit -m "wave20 shard ${{ matrix.shard }}") && \
+            git push origin "HEAD:$BR" && break || sleep $((RANDOM % 25 + 5))
+          done
