@@ -1,0 +1,1 @@
+{"ip": "124.222.217.192", "port": 11438, "status": 200, "body": "{\"object\":\"list\",\"data\":[{\"id\":\"minicpm-v:latest\",\"object\":\"model\",\"created\":1785725303,\"owned_by\":\"library\"}]}\n", "locked": false}
