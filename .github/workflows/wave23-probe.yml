@@ -1,0 +1,64 @@
+name: wave23-probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wave23
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: pip install -q aiohttp
+
+      - name: Full sweep shard ${{ matrix.shard }}
+        env:
+          SHARD: ${{ matrix.shard }}
+          SHARDS: "20"
+          IP_MODE: "all"
+          PORT_RANGE: "8000,8080,11434,8788,8799,3000,9000,8888"
+          PREFIX_JSON: "alibaba_pfx.json"
+          CONC: "900"
+          TO: "1.0"
+          OUT: "w23_hits_${{ matrix.shard }}.jsonl"
+        run: python3 gen_portsweep.py
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: w23-${{ matrix.shard }}
+          path: |
+            w23_hits_${{ matrix.shard }}.jsonl
+            w23_hits_${{ matrix.shard }}.jsonl.locked
+          if-no-files-found: ignore
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          BR="wave23"
+          mkdir -p w23_art/w23-${{ matrix.shard }}
+          cp w23_hits_${{ matrix.shard }}.jsonl w23_art/w23-${{ matrix.shard }}/ 2>/dev/null || true
+          cp w23_hits_${{ matrix.shard }}.jsonl.locked w23_art/w23-${{ matrix.shard }}/ 2>/dev/null || true
+          git add -A w23_art || true
+          git commit -m "wave23 shard ${{ matrix.shard }}" 2>/dev/null || true
+          for i in 1 2 3 4 5 6 7 8; do
+            git pull --rebase --autostash origin "$BR" && git push origin "HEAD:$BR" && break || sleep $((RANDOM % 25 + 5))
+          done
