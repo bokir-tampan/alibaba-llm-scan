@@ -1,0 +1,250 @@
+{"ip": "101.132.237.176", "port": 8001, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script>window.location.replace('/login?from=%2Fv1%2Fmodels');</script></head><body style='background-color:white; color:white;'>\n\n\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                                                                             ", "locked": true}
+{"ip": "101.133.150.20", "port": 8002, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.27.3</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "101.133.167.188", "port": 8001, "status": 401, "body": "<!doctype html>\n<html lang=en>\n<title>401 Unauthorized</title>\n<h1>Unauthorized</h1>\n<p>The server could not verify that you are authorized to access the URL requested. You either supplied the wrong credentials (e.g. a bad password), or your browser doesn&#39;t understand how to supply the credentials required.</p>\n", "locked": true}
+{"ip": "101.200.147.156", "port": 8001, "status": 401, "body": "{\"error\":\"\u8bf7\u767b\u5f55\u5df2\u901a\u8fc7\u5ba1\u6838\u7684\u8d26\u53f7\uff0c\u6216\u63d0\u4f9b\u6709\u6548\u7684API Key\"}", "locked": true}
+{"ip": "101.200.192.76", "port": 5000, "status": 403, "body": "{\"code\":403,\"error\":\"\\u7981\\u6b62\\u8bbf\\u95ee\"}\n", "locked": true}
+{"ip": "101.201.71.116", "port": 8001, "status": 402, "body": "", "locked": true}
+{"ip": "101.37.24.124", "port": 8001, "status": 401, "body": "{\n  \"message\":\"Unauthorized\"\n}", "locked": true}
+{"ip": "106.14.207.240", "port": 8001, "status": 401, "body": "{\"timestamp\":1796283591195,\"status\":401,\"error\":\"Unauthorized\",\"message\":\"Full authentication is required to access this resource\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "114.215.174.112", "port": 11435, "status": 401, "body": "{\"error\":{\"code\":401,\"message\":\"Invalid or missing API key\",\"type\":\"authentication_error\"}}\n", "locked": true}
+{"ip": "114.215.211.200", "port": 8001, "status": 401, "body": "{\"request_id\":\"b2d569fe-2526-4be8-a98d-f49b761131bc\",\"code\":\"UNAUTHENTICATED\",\"message\":\"missing or malformed authorization header\"}", "locked": true}
+{"ip": "114.55.176.116", "port": 8001, "status": 401, "body": "{\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "114.55.234.208", "port": 8003, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.20.1</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "116.62.160.176", "port": 8002, "status": 403, "body": "\u8bbf\u95ee\u9a8c\u8bc1\u5931\u8d25\uff0cIP\u5df2\u9650\u5236\u8bbf\u95ee1\u5c0f\u65f6", "locked": true}
+{"ip": "116.62.37.148", "port": 5000, "status": 401, "body": "", "locked": true}
+{"ip": "118.31.2.148", "port": 8001, "status": 401, "body": "{\"timestamp\":1796285643877,\"status\":401,\"error\":\"Unauthorized\",\"message\":\"\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "118.31.60.24", "port": 5000, "status": 401, "body": "", "locked": true}
+{"ip": "119.23.16.28", "port": 8001, "status": 401, "body": "{\"timestamp\":\"2026-12-03 16:15:31\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"Full authentication is required to access this resource\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "120.24.48.140", "port": 8003, "status": 401, "body": "{\"success\":false,\"code\":401,\"msg\":\"\u767b\u5f55\u72b6\u6001\u5df2\u8fc7\u671f\uff0c\u8bf7\u91cd\u65b0\u767b\u5f55\",\"data\":null,\"timestamp\":\"1796285748984\"}", "locked": true}
+{"ip": "120.24.171.68", "port": 7860, "status": 401, "body": "<html>\r\n<head><title>401 Authorization Required</title></head>\r\n<body>\r\n<center><h1>401 Authorization Required</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "120.24.178.176", "port": 8001, "status": 401, "body": "{\"error\":{\"message\":\"\u672a\u63d0\u4f9b\u4ee4\u724c (request id: 2026120308182220909539150576220)\",\"type\":\"one_api_error\"}}", "locked": true}
+{"ip": "120.24.225.184", "port": 8001, "status": 403, "body": "<!DOCTYPE html>\n<html>\n\n<head>\n    <title>Forbidden</title>\n</head>\n\n<body>\n    <h1>Forbidden</h1>\n    <p>\n        If you are the system administrator, add your IP address to the\n        whitelist or disable whitelist mode by editing\n        <code>config.yaml</code> in the root directory of your installation.\n    </p>\n    <hr />\n    <p>\n        <em>Connection from 20.64.49.219 has been blocked. This attempt\n            has been logged.</em>\n    </p>\n</body>\n\n</html>\n", "locked": true}
+{"ip": "120.25.124.124", "port": 8001, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.20.1</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "120.25.124.124", "port": 8002, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.20.1</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "120.25.199.204", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "120.25.214.172", "port": 8001, "status": 401, "body": "{\"timestamp\":1796285991394,\"status\":401,\"error\":\"Unauthorized\",\"message\":\"\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "120.26.90.60", "port": 8001, "status": 401, "body": "{\n  \"message\":\"Unauthorized\",\n  \"request_id\":\"d190d25cc639f65bc4b33477d8104d30\"\n}", "locked": true}
+{"ip": "120.55.70.116", "port": 5000, "status": 401, "body": "{\"code\":\"401\",\"message\":\"Unauthorized\"}", "locked": true}
+{"ip": "120.55.64.96", "port": 8001, "status": 401, "body": "{\"error\":\"unauthorized\"}", "locked": true}
+{"ip": "120.76.59.60", "port": 8001, "status": 402, "body": "{\"msg\":\"token\u4e0d\u5b58\u5728\",\"code\":-998}", "locked": true}
+{"ip": "120.76.141.120", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "120.76.217.244", "port": 8001, "status": 403, "body": "403.k02", "locked": true}
+{"ip": "120.79.2.164", "port": 7860, "status": 401, "body": "{\"error\": \"bad app key\", \"fails\": 1}", "locked": true}
+{"ip": "120.79.246.8", "port": 5000, "status": 401, "body": "", "locked": true}
+{"ip": "121.196.168.48", "port": 5000, "status": 401, "body": "{\"status\":false,\"code\":\"401\",\"message\":\"\\u7528\\u6237\\u672A\\u767B\\u5F55\",\"data\":\"{\\u0022status\\u0022:false,\\u0022code\\u0022:\\u0022101\\u0022,\\u0022message\\u0022:\\u0022\\u7528\\u6237\\u672A\\u767B\\u5F55\\u0022,\\u0022data\\u0022:null}\"}", "locked": true}
+{"ip": "121.196.217.84", "port": 8002, "status": 401, "body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>401 Unauthorized</title>\n</head><body>\n<h1>Unauthorized</h1>\n<p>This server could not verify that you\nare authorized to access the document\nrequested.  Either you supplied the wrong\ncredentials (e.g., bad password), or your\nbrowser doesn't understand how to supply\nthe credentials required.</p>\n</body></html>\n", "locked": true}
+{"ip": "121.196.144.88", "port": 8003, "status": 401, "body": "{\"detail\":\"\u672a\u767b\u5f55 lugwit_auth\uff1a\u8bf7\u5148\u901a\u8fc7\u7edf\u4e00\u8ba4\u8bc1\u767b\u5f55\",\"auth_required\":true}", "locked": true}
+{"ip": "121.40.96.72", "port": 8002, "status": 401, "body": "{\"error\":\"unauthorized\",\"error_description\":\"Full authentication is required to access this resource\"}", "locked": true}
+{"ip": "121.40.96.72", "port": 8003, "status": 401, "body": "{\"error\":\"unauthorized\",\"error_description\":\"Full authentication is required to access this resource\"}", "locked": true}
+{"ip": "121.40.118.200", "port": 8001, "status": 401, "body": "{\"error\":{\"code\":\"\",\"message\":\"Invalid token (request id: 202612030831098751086938268d9d691Gc0Se6)\",\"type\":\"api_error\"}}", "locked": true}
+{"ip": "121.40.69.200", "port": 8001, "status": 401, "body": "<html>\r\n<head><title>401 Authorization Required</title></head>\r\n<body>\r\n<center><h1>401 Authorization Required</h1></center>\r\n<hr><center>nginx/1.16.1</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "121.40.99.140", "port": 8001, "status": 401, "body": "{\"detail\":\"\u7f3a\u5c11 X-Internal-Token header\"}", "locked": true}
+{"ip": "121.41.106.52", "port": 8001, "status": 403, "body": "<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"textml;charset=UTF-8\" />\n   <style>body{background-color:#FFFFFF}</style> \n<title>Non-compliance ICP Filing</title>\n  <script language=\"javascript\" type=\"text/javascript\">\n         window.onload = function () { \n           document.getElementById(\"mainFrame\").src= \"http://www.aliyun.com/beian/beian-block?id=00000000006044917502\";\n            }\n</script>   \n</head>\n  <body>\n    <iframe style=\"width:860px; height:500px;position:absolute;margin", "locked": true}
+{"ip": "121.41.106.52", "port": 8003, "status": 403, "body": "<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"textml;charset=UTF-8\" />\n   <style>body{background-color:#FFFFFF}</style> \n<title>Non-compliance ICP Filing</title>\n  <script language=\"javascript\" type=\"text/javascript\">\n         window.onload = function () { \n           document.getElementById(\"mainFrame\").src= \"http://www.aliyun.com/beian/beian-block?id=00000000006044917502\";\n            }\n</script>   \n</head>\n  <body>\n    <iframe style=\"width:860px; height:500px;position:absolute;margin", "locked": true}
+{"ip": "121.41.179.204", "port": 5000, "status": 401, "body": "<script>alert('Fail to login: basic auth for ScrapydWeb has been enabled');</script>", "locked": true}
+{"ip": "121.43.52.4", "port": 5000, "status": 401, "body": "{\"error\":{\"type\":\"Unauthorized\",\"message\":\"Invalid API key\"}}", "locked": true}
+{"ip": "121.43.116.80", "port": 8001, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.30.6</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "123.56.10.244", "port": 5000, "status": 401, "body": "<meta charset='utf-8'><script>location.replace('/login.html')</script>\u8bf7\u5148\u767b\u5f55", "locked": true}
+{"ip": "123.56.106.8", "port": 8001, "status": 401, "body": "{\"detail\":{\"error\":{\"message\":\"\u65e0\u6548\u7684\u670d\u52a1\u8bbf\u95ee\u5bc6\u94a5\u3002\",\"type\":\"authentication_error\",\"code\":\"invalid_api_key\"}}}", "locked": true}
+{"ip": "123.57.141.152", "port": 8001, "status": 401, "body": "{\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"\u672a\u767b\u5f55\u6216\u4ee4\u724c\u65e0\u6548\"}}", "locked": true}
+{"ip": "123.57.208.220", "port": 8001, "status": 401, "body": "<!DOCTYPE html>\n<html>\n\n<head>\n    <title>Unauthorized</title>\n</head>\n\n<body>\n    <h1>Unauthorized</h1>\n    <p>\n        If you are the system administrator, you can configure the\n        <code>basicAuthUser</code> credentials by editing\n        <code>config.yaml</code> in the root directory of your installation.\n    </p>\n</body>\n\n</html>\n", "locked": true}
+{"ip": "139.129.24.108", "port": 8001, "status": 401, "body": "{\"code\":401001,\"success\":false,\"error\":\"Unauthorized\",\"message\":\"\u7f3a\u5c11\u6709\u6548\u7684\u8ba4\u8bc1\u4fe1\u606f\",\"status\":401,\"timestamp\":1796287128673}", "locked": true}
+{"ip": "139.196.157.128", "port": 8003, "status": 401, "body": "{\"success\": false, \"error\": \"\\u672a\\u6388\\u6743\", \"code\": \"unauthorized\"}", "locked": true}
+{"ip": "139.196.187.48", "port": 7860, "status": 401, "body": "{\"error\":{\"code\":\"\",\"message\":\"Invalid token (request id: 20261203084004103022097vAz2MDTbajhhR6Y7)\",\"type\":\"new_api_error\"}}", "locked": true}
+{"ip": "139.196.113.36", "port": 8002, "status": 401, "body": "401 Unauthorized", "locked": true}
+{"ip": "182.92.5.228", "port": 5000, "status": 401, "body": "{\"detail\":\"Unauthorized\"}", "locked": true}
+{"ip": "182.92.80.248", "port": 8001, "status": 401, "body": "{\"error\":\"Invalid or missing API key. Use: Bearer <key> or x-api-key: <key>\"}", "locked": true}
+{"ip": "182.92.20.172", "port": 8003, "status": 401, "body": "{\"detail\":\"a valid bearer key is required\"}", "locked": true}
+{"ip": "39.100.75.88", "port": 5000, "status": 401, "body": "Not authorized\n", "locked": true}
+{"ip": "39.102.73.68", "port": 7861, "status": 401, "body": "{\"detail\":\"\u672a\u767b\u5f55\"}", "locked": true}
+{"ip": "39.102.152.144", "port": 8001, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script>window.location.replace('/login?from=%2Fv1%2Fmodels');</script></head><body style='background-color:white; color:white;'>\n\n\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                                                                             ", "locked": true}
+{"ip": "39.105.10.248", "port": 5000, "status": 403, "body": "{\"detail\":\"forbidden\"}", "locked": true}
+{"ip": "39.105.146.72", "port": 8002, "status": 401, "body": "", "locked": true}
+{"ip": "39.106.114.48", "port": 5000, "status": 401, "body": "{\"detail\": \"\u8bf7\u5148\u767b\u5f55\u540e\u53f0\uff0cAPI \u8c03\u7528\u8bf7\u643a\u5e26\u672c\u7ad9 API Key\", \"error\": {\"message\": \"\u8bf7\u5148\u767b\u5f55\u540e\u53f0\uff0cAPI \u8c03\u7528\u8bf7\u643a\u5e26\u672c\u7ad9 API Key\", \"type\": \"gateway_error\"}}", "locked": true}
+{"ip": "39.106.190.12", "port": 8001, "status": 401, "body": "{\"detail\":{\"code\":\"not_authenticated\",\"message\":\"Authentication required\",\"retry_after\":null}}", "locked": true}
+{"ip": "39.104.17.48", "port": 7861, "status": 401, "body": "<html><head><title>Document Error: Unauthorized</title></head>\r\n<body><h2>Access Error: Unauthorized</h2>\r\n<p>Access to this document requires a User ID</p></body></html>", "locked": true}
+{"ip": "39.104.108.252", "port": 8001, "status": 401, "body": "{\"success\":false,\"errCode\":\"401\",\"errMessage\":\"Not Authenticated\"}", "locked": true}
+{"ip": "39.105.174.20", "port": 5000, "status": 401, "body": "\u9700\u8981\u5bc6\u7801\n", "locked": true}
+{"ip": "39.106.139.24", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "39.106.205.108", "port": 8001, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "39.107.114.188", "port": 8001, "status": 401, "body": "Authentication required", "locked": true}
+{"ip": "39.107.247.240", "port": 8003, "status": 401, "body": "", "locked": true}
+{"ip": "39.108.128.128", "port": 5000, "status": 401, "body": "{\"error\":{\"message\":\"\u672a\u63d0\u4f9b\u4ee4\u724c (request id: 2026120317010870539681442450029)\",\"type\":\"one_api_error\"}}", "locked": true}
+{"ip": "39.108.75.160", "port": 8003, "status": 401, "body": "", "locked": true}
+{"ip": "39.100.142.8", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "39.101.187.252", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "39.103.130.212", "port": 8001, "status": 403, "body": "{\"timestamp\":\"2026-12-03T09:05:26.917+00:00\",\"status\":403,\"error\":\"Forbidden\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "39.96.1.40", "port": 5000, "status": 401, "body": "", "locked": true}
+{"ip": "39.96.5.156", "port": 8001, "status": 403, "body": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head>\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=gb2312\"/>\r\n<title>403 - \u05b9: \u02b1\u073e</title>\r\n<style type=\"text/css\">\r\n<!--\r\nbody{margin:0;font-size:.7em;font-family:Verdana, Arial, Helvetica, sans-serif;background:#EEEEEE;}\r\nfieldset{padding:0 15px 10px 15px;} \r\nh1{font-size:2.4em;margin:0;color:#FFF;}\r\nh2{font-size:1.7em;margin", "locked": true}
+{"ip": "39.99.34.104", "port": 8001, "status": 401, "body": "<!DOCTYPE html>\n<html>\n\n<head>\n    <title>Unauthorized</title>\n</head>\n\n<body>\n    <h1>Unauthorized</h1>\n    <p>\n        If you are the system administrator, you can configure the\n        <code>basicAuthUser</code> credentials by editing\n        <code>config.yaml</code> in the root directory of your installation.\n    </p>\n</body>\n\n</html>\n", "locked": true}
+{"ip": "39.99.160.188", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "43.103.54.236", "port": 7861, "status": 401, "body": "{\"detail\":\"Missing authentication credentials. Use 'key' URL parameter, 'x-goog-api-key', 'x-anthropic-auth-token', 'anthropic-auth-token', 'x-api-key', 'access_token' header, or 'Authorization: Bearer <token>'\"}", "locked": true}
+{"ip": "43.106.1.196", "port": 5000, "status": 401, "body": "{\"detail\":\"Invalid or missing API Key\"}\n", "locked": true}
+{"ip": "43.106.7.148", "port": 8001, "status": 401, "body": "Unauthorized", "locked": true}
+{"ip": "43.110.25.148", "port": 8001, "status": 403, "body": "{\"error\":\"Invalid or missing API Key\"}", "locked": true}
+{"ip": "47.100.32.20", "port": 11435, "status": 401, "body": "<html><head><title>Document Error: Unauthorized</title></head>\r\n<body><h2>Access Error: Unauthorized</h2>\r\n<p>Access to this document requires a User ID</p></body></html>", "locked": true}
+{"ip": "47.100.32.20", "port": 11436, "status": 401, "body": "<html><head><title>Document Error: Unauthorized</title></head>\r\n<body><h2>Access Error: Unauthorized</h2>\r\n<p>Access to this document requires a User ID</p></body></html>", "locked": true}
+{"ip": "47.102.47.48", "port": 8001, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script>window.location.replace('/login?from=%2Fv1%2Fmodels');</script></head><body style='background-color:white; color:white;'>\n\n\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                                                                             ", "locked": true}
+{"ip": "47.102.135.0", "port": 11436, "status": 401, "body": "{\"error\":{\"message\":\"Unauthorized\",\"type\":\"unauthorized\"}}", "locked": true}
+{"ip": "47.103.110.84", "port": 5000, "status": 401, "body": "{\"success\":false,\"message\":\"\\u672A\\u63D0\\u4F9B\\u8BA4\\u8BC1\\u4EE4\\u724C\"}", "locked": true}
+{"ip": "47.105.108.60", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "47.104.104.88", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "47.104.144.208", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "47.104.144.208", "port": 8002, "status": 401, "body": "", "locked": true}
+{"ip": "47.105.113.188", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "47.105.155.216", "port": 8001, "status": 401, "body": "{\"code\":1,\"msg\":\"Full authentication is required to access this resource\",\"data\":\"Full authentication is required to access this resource\"}", "locked": true}
+{"ip": "47.106.15.136", "port": 8001, "status": 401, "body": "{\"code\":401,\"status\":401,\"message\":\"\u8eab\u4efd\u8ba4\u8bc1\u5df2\u5931\u6548\uff08\u65e0token\uff09\",\"success\":false}", "locked": true}
+{"ip": "47.106.109.52", "port": 8001, "status": 401, "body": "{\"code\":401,\"status\":401,\"message\":\"\u8eab\u4efd\u8ba4\u8bc1\u5df2\u5931\u6548\uff08\u65e0token\uff09\",\"success\":false}", "locked": true}
+{"ip": "47.106.140.176", "port": 8001, "status": 401, "body": "{\"detail\":\"\u672a\u63d0\u4f9b\u6709\u6548\u7684 Authorization \u5934\"}", "locked": true}
+{"ip": "47.108.67.212", "port": 5000, "status": 401, "body": "", "locked": true}
+{"ip": "47.108.215.84", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "47.109.24.204", "port": 8001, "status": 403, "body": "Status 403: Forbidden", "locked": true}
+{"ip": "47.109.41.12", "port": 5000, "status": 403, "body": "", "locked": true}
+{"ip": "47.109.129.144", "port": 5000, "status": 401, "body": "<html>\r\n<head><title>401 Authorization Required</title></head>\r\n<body>\r\n<center><h1>401 Authorization Required</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.109.189.104", "port": 5000, "status": 401, "body": "{\"error\":{\"code\":\"\",\"message\":\"Invalid token (request id: 202612030948077755080668268d9d6yUGXGBYS)\",\"type\":\"new_api_error\"}}", "locked": true}
+{"ip": "47.108.28.104", "port": 5000, "status": 403, "body": "\u65e0\u6548\u8f93\u5165", "locked": true}
+{"ip": "47.108.51.116", "port": 8002, "status": 401, "body": "{\"path\":\"/v1/models\",\"code\":\"UNAUTHORIZED\",\"error\":\"Unauthorized\",\"message\":\"\u8ba4\u8bc1\u5931\u8d25\",\"timestamp\":\"2026-12-03T17:48:21.033245274\",\"status\":401}", "locked": true}
+{"ip": "47.108.162.180", "port": 8002, "status": 401, "body": "{\"path\":\"/v1/models\",\"code\":\"UNAUTHORIZED\",\"error\":\"Unauthorized\",\"message\":\"\u8ba4\u8bc1\u5931\u8d25\",\"timestamp\":\"2026-12-03T17:48:33.007846438\",\"status\":401}", "locked": true}
+{"ip": "47.108.187.240", "port": 8001, "status": 401, "body": "{\"error\": \"\\u672a\\u6388\\u6743\\u8bbf\\u95ee\", \"message\": \"\\u7f3a\\u5c11\\u8ba4\\u8bc1\\u4ee4\\u724c\", \"detail\": \"\\u8bf7\\u6c42\\u5fc5\\u987b\\u5305\\u542b\\u6709\\u6548\\u7684 JWT token\\uff08API Gateway \\u6a21\\u5f0f\\uff09\"}", "locked": true}
+{"ip": "47.109.24.136", "port": 8002, "status": 401, "body": "{\"code\":401,\"msg\":\"\u8eab\u4efd\u9a8c\u8bc1\u5df2\u8fc7\u671f,\u8bf7\u91cd\u65b0\u767b\u5f55\"}", "locked": true}
+{"ip": "47.110.61.176", "port": 8001, "status": 401, "body": "{\"timestamp\":\"2026-12-03T09:49:18.516+0000\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"Unauthorized\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "47.111.97.84", "port": 8001, "status": 401, "body": "{\"success\":false,\"error\":\"UNAUTHORIZED\",\"message\":\"\\u7f3a\\u5c11\\u8ba4\\u8bc1\\u4ee4\\u724c\"}", "locked": true}
+{"ip": "47.111.97.84", "port": 8002, "status": 401, "body": "{\"success\":false,\"error\":\"UNAUTHORIZED\",\"message\":\"\\u7f3a\\u5c11\\u8ba4\\u8bc1\\u4ee4\\u724c\"}", "locked": true}
+{"ip": "47.111.161.148", "port": 5000, "status": 403, "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied.</Message><Key>models</Key><BucketName>v1</BucketName><Resource>/v1/models</Resource><RequestId>18EDB58F8D163802</RequestId><HostId>98a9bb02-4d49-4ab8-9b4d-5efb97efff77</HostId></Error>", "locked": true}
+{"ip": "47.112.163.120", "port": 8001, "status": 401, "body": "{\"code\":401,\"message\":\"\u672a\u767b\u5f55\"}", "locked": true}
+{"ip": "47.112.11.200", "port": 8001, "status": 403, "body": "\u8bf7\u786e\u8ba4\u8bf7\u6c42\u5934\u4e2d\u6709TenantId\u53c2\u6570\uff0c\u5e76\u4e14\u662f\u6570\u5b57", "locked": true}
+{"ip": "47.112.11.200", "port": 8002, "status": 403, "body": "\u8bf7\u786e\u8ba4\u8bf7\u6c42\u5934\u4e2d\u6709TenantId\u53c2\u6570\uff0c\u5e76\u4e14\u662f\u6570\u5b57", "locked": true}
+{"ip": "47.112.11.200", "port": 8003, "status": 403, "body": "\u8bf7\u786e\u8ba4\u8bf7\u6c42\u5934\u4e2d\u6709TenantId\u53c2\u6570\uff0c\u5e76\u4e14\u662f\u6570\u5b57", "locked": true}
+{"ip": "47.112.108.188", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "47.113.115.80", "port": 8001, "status": 401, "body": "{\"code\":401,\"message\":\"\u672a\u767b\u5f55\u6216\u767b\u5f55\u5df2\u8fc7\u671f\"}", "locked": true}
+{"ip": "47.113.220.80", "port": 8001, "status": 403, "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error>\n  <Code>AccessDenied</Code>\n  <Message>You have no right to access this object because of bucket acl.</Message>\n  <RequestId>6B113BF60A6B303635FBDB28</RequestId>\n  <HostId>sce-img.oss-cn-heyuan-internal.aliyuncs.com</HostId>\n  <EC>0003-00000001</EC>\n  <RecommendDoc>https://api.aliyun.com/troubleshoot?q=0003-00000001</RecommendDoc>\n</Error>\n", "locked": true}
+{"ip": "47.115.56.40", "port": 5000, "status": 401, "body": "{\"code\":401,\"data\":null,\"msg\":\"\\u9274\\u6743\\u5931\\u8d25\"}\n", "locked": true}
+{"ip": "47.115.147.68", "port": 8002, "status": 401, "body": "{\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "47.116.57.52", "port": 8001, "status": 401, "body": "{\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "47.117.174.148", "port": 11435, "status": 403, "body": "", "locked": true}
+{"ip": "47.117.2.4", "port": 8003, "status": 401, "body": "{\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "47.117.135.36", "port": 7860, "status": 403, "body": "forbidden", "locked": true}
+{"ip": "47.118.50.252", "port": 8001, "status": 401, "body": "<!DOCTYPE html>\n<html>\n\n<head>\n    <title>Unauthorized</title>\n</head>\n\n<body>\n    <h1>Unauthorized</h1>\n    <p>\n        If you are the system administrator, you can configure the\n        <code>basicAuthUser</code> credentials by editing\n        <code>config.yaml</code> in the root directory of your installation.\n    </p>\n</body>\n\n</html>\n", "locked": true}
+{"ip": "47.119.120.228", "port": 8001, "status": 401, "body": "{\"code\":1001,\"message\":\"\u672a\u767b\u5f55\"}", "locked": true}
+{"ip": "47.119.188.80", "port": 8001, "status": 401, "body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>401 Unauthorized</title>\n</head><body>\n<h1>Unauthorized</h1>\n<p>This server could not verify that you\nare authorized to access the document\nrequested.  Either you supplied the wrong\ncredentials (e.g., bad password), or your\nbrowser doesn't understand how to supply\nthe credentials required.</p>\n<hr>\n<address>Apache/2.4.62 (Debian) Server at 47.119.188.80 Port 8001</address>\n</body></html>\n", "locked": true}
+{"ip": "47.120.0.76", "port": 8002, "status": 401, "body": "{\"error\":\"unauthorized\",\"error_description\":\"Full authentication is required to access this resource\"}", "locked": true}
+{"ip": "47.120.0.76", "port": 8003, "status": 401, "body": "{\"error\":\"unauthorized\",\"error_description\":\"Full authentication is required to access this resource\"}", "locked": true}
+{"ip": "47.121.138.212", "port": 5000, "status": 401, "body": "\u9700\u8981\u767b\u5f55", "locked": true}
+{"ip": "47.121.186.4", "port": 8003, "status": 401, "body": "{\"error\":\"unauthorized\",\"error_description\":\"Full authentication is required to access this resource\"}", "locked": true}
+{"ip": "47.121.186.4", "port": 8002, "status": 401, "body": "{\"error\":\"unauthorized\",\"error_description\":\"Full authentication is required to access this resource\"}", "locked": true}
+{"ip": "47.120.14.180", "port": 8001, "status": 403, "body": "", "locked": true}
+{"ip": "47.122.111.48", "port": 8002, "status": 401, "body": "{\"ok\":false,\"code\":401,\"msg\":\"\u65e0\u6743\u9650\uff1a\u7ba1\u7406\u5bc6\u94a5\u9519\u8bef\"}", "locked": true}
+{"ip": "47.236.98.168", "port": 5000, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.237.64.200", "port": 8002, "status": 401, "body": "{\"detail\":\"Authentication required. Provide API key via X-API-Key header or Authorization: Bearer <token> header.\"}", "locked": true}
+{"ip": "47.238.139.16", "port": 8003, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.238.139.16", "port": 8002, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.242.243.220", "port": 8002, "status": 401, "body": "", "locked": true}
+{"ip": "47.243.58.84", "port": 8001, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.26.2</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.243.58.84", "port": 8002, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.26.2</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.243.58.84", "port": 8003, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.26.2</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.243.136.236", "port": 7860, "status": 401, "body": "<html><head><title>Document Error: Unauthorized</title></head>\r\n<body><h2>Access Error: Unauthorized</h2>\r\n<p>Access to this document requires a User ID</p></body></html>", "locked": true}
+{"ip": "47.242.200.116", "port": 8001, "status": 401, "body": "not authorized (check login and password)\n", "locked": true}
+{"ip": "47.243.73.192", "port": 8001, "status": 401, "body": "{\"status\":false,\"code\":\"unauthorized\",\"msg\":\"\u672a\u767b\u5f55\u6216\u767b\u5f55\u5df2\u8fc7\u671f\uff0c\u8bf7\u5237\u65b0\u9875\u9762\u91cd\u65b0\u767b\u5f55\"}", "locked": true}
+{"ip": "47.243.180.140", "port": 5000, "status": 401, "body": "{\"code\":401,\"data\":null,\"message\":\"\\u672a\\u63d0\\u4f9b\\u8ba4\\u8bc1\\u4fe1\\u606f\"}\n", "locked": true}
+{"ip": "47.251.80.88", "port": 8001, "status": 401, "body": "{\"error\":{\"code\":\"http_error\",\"message\":\"Missing Authorization header\"}}", "locked": true}
+{"ip": "47.251.50.232", "port": 5000, "status": 401, "body": "", "locked": true}
+{"ip": "47.254.203.76", "port": 7861, "status": 401, "body": "{\"detail\":\"Missing authentication credentials. Use 'key' URL parameter, 'x-goog-api-key', 'x-anthropic-auth-token', 'anthropic-auth-token', 'x-api-key', 'access_token' header, or 'Authorization: Bearer <token>'\"}", "locked": true}
+{"ip": "47.77.225.196", "port": 8001, "status": 403, "body": "{\"error\":{\"code\":\"403\",\"message\":\"API token required. Provide sk-* in Authorization, api-key header, query parameter, or JSON body.\",\"message_zh\":\"\u9700\u8981API\u4ee4\u724c\u3002\u8bf7\u5728 Authorization\u3001api-key \u8bf7\u6c42\u5934\u3001URL \u53c2\u6570\u6216 JSON \u6b63\u6587\u4e2d\u63d0\u4f9b sk-*\u3002\",\"type\":\"gateway_error\"}}\n", "locked": true}
+{"ip": "47.83.26.4", "port": 8002, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.26.3</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.83.26.4", "port": 8001, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.26.3</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.83.26.4", "port": 8003, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.26.3</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.84.190.92", "port": 5000, "status": 401, "body": "Authorization failed.", "locked": true}
+{"ip": "47.84.88.8", "port": 5000, "status": 401, "body": "{\"error\":\"invalid api key\"}\n", "locked": true}
+{"ip": "47.85.7.160", "port": 8001, "status": 403, "body": "{\"auth_hint\":\"\u8bf7\u5728 Header \u4e2d\u6dfb\u52a0 X-Access-Password \u6216\u901a\u8fc7 Cookie \u63d0\u4f9b\u5bc6\u7801\",\"client_ip\":\"20.64.49.219\",\"error\":\"\u8bbf\u95ee\u88ab\u62d2\u7edd\uff1aIP \u4e0d\u5728\u767d\u540d\u5355\u4e2d\",\"need_auth\":true}", "locked": true}
+{"ip": "47.92.213.104", "port": 8001, "status": 401, "body": "{\"detail\":\"\u672a\u6388\u6743\"}", "locked": true}
+{"ip": "47.93.122.144", "port": 8001, "status": 401, "body": "{\"code\":401,\"message\":\"Missing Authorization header\"}\n", "locked": true}
+{"ip": "47.93.122.144", "port": 8003, "status": 401, "body": "{\"code\":401,\"message\":\"Missing Authorization header\"}\n", "locked": true}
+{"ip": "47.93.122.144", "port": 8002, "status": 401, "body": "{\"code\":401,\"message\":\"Missing Authorization header\"}\n", "locked": true}
+{"ip": "47.94.45.120", "port": 8001, "status": 401, "body": "<head>\r\n<title>Error response</title>\r\n</head>\r\n<body>\r\n<h1>Error response</h1>\r\n<p>Error code 401.\r\n<p>Message: Unauthorized.\r\n</body>\r\n", "locked": true}
+{"ip": "47.94.175.180", "port": 5000, "status": 401, "body": "{\"error\":\"model api key unauthorized\",\"error_code\":\"unauthorized\",\"ok\":false,\"reason\":\"unauthorized\",\"subject\":\"model_api_key\"}\n", "locked": true}
+{"ip": "47.95.0.44", "port": 8002, "status": 401, "body": "", "locked": true}
+{"ip": "47.95.141.48", "port": 5000, "status": 403, "body": "<!doctype html>\n<html lang=en>\n<title>403 Forbidden</title>\n<h1>Forbidden</h1>\n<p>Access Denied</p>\n", "locked": true}
+{"ip": "47.95.160.244", "port": 8001, "status": 401, "body": "{\"timestamp\":\"2026-12-03T10:39:26.357+0000\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"Unauthorized\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "47.95.179.160", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "47.95.179.160", "port": 8002, "status": 401, "body": "", "locked": true}
+{"ip": "47.92.230.168", "port": 8001, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script>window.location.replace('/login?from=%2Fv1%2Fmodels');</script></head><body style='background-color:white; color:white;'>\n\n\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                                                                             ", "locked": true}
+{"ip": "47.93.29.148", "port": 11435, "status": 401, "body": "{\"error\":\"unauthorized: missing or invalid api key\"}", "locked": true}
+{"ip": "47.93.53.244", "port": 5000, "status": 401, "body": "{\"code\":401,\"message\":\"\u672a\u6388\u6743\uff1aFull authentication is required to access this resource\"}", "locked": true}
+{"ip": "47.94.20.136", "port": 8003, "status": 401, "body": "{\"code\":401,\"message\":\"\u8ba4\u8bc1\u5931\u8d25\"}", "locked": true}
+{"ip": "47.94.216.0", "port": 8002, "status": 401, "body": "{\"detail\":\"\u9700\u8981\u8bbf\u95ee\u5bc6\u7801\"}", "locked": true}
+{"ip": "47.94.243.88", "port": 8002, "status": 401, "body": "{\"detail\":\"\u8bf7\u767b\u5f55\u76d2\u5b50\u8d26\u53f7\"}", "locked": true}
+{"ip": "47.94.243.88", "port": 8003, "status": 401, "body": "{\"detail\":\"\u8bf7\u767b\u5f55\u76d2\u5b50\u8d26\u53f7\"}", "locked": true}
+{"ip": "47.96.188.236", "port": 8002, "status": 403, "body": "{\"error\":\"inference_only\"}", "locked": true}
+{"ip": "47.99.157.24", "port": 5000, "status": 403, "body": "{\"success\":false,\"message\":\"invalid CC session\"}", "locked": true}
+{"ip": "47.96.224.116", "port": 8003, "status": 401, "body": "{\"timestamp\":1796294626156,\"status\":401,\"error\":\"Unauthorized\",\"message\":\"No message available\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "47.97.26.248", "port": 8001, "status": 401, "body": "{\"code\":\"SESSION_EXPIRED\",\"message\":\"\u8bf7\u5148\u767b\u5f55\",\"requestId\":\"5f823443-af01-4d89-9856-625563901d0f\",\"serverTime\":1796294632437,\"data\":null}", "locked": true}
+{"ip": "47.97.160.204", "port": 8001, "status": 401, "body": "{\"code\":401,\"success\":false,\"data\":null,\"msg\":\"\u6ca1\u6709\u767b\u5f55\"}", "locked": true}
+{"ip": "47.99.157.24", "port": 5000, "status": 403, "body": "{\"success\":false,\"message\":\"invalid CC session\"}", "locked": true}
+{"ip": "59.110.156.212", "port": 8001, "status": 401, "body": "{\"error\":{\"message\":\"\u65e0\u6548\u7684\u672c\u5730 API Key\",\"type\":\"gateway_error\",\"status\":401}}", "locked": true}
+{"ip": "59.110.19.208", "port": 8002, "status": 401, "body": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>401 Unauthorized</title>\n</head><body>\n<h1>Unauthorized</h1>\n<p>This server could not verify that you\nare authorized to access the document\nrequested.  Either you supplied the wrong\ncredentials (e.g., bad password), or your\nbrowser doesn't understand how to supply\nthe credentials required.</p>\n</body></html>\n", "locked": true}
+{"ip": "59.110.129.188", "port": 5000, "status": 401, "body": "{\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "8.130.18.16", "port": 8001, "status": 401, "body": "{\"code\":\"401\",\"message\":\"\u672a\u767b\u5f55\"}", "locked": true}
+{"ip": "8.130.115.124", "port": 8002, "status": 401, "body": "{\"timestamp\":\"2026-12-03T10:49:12.946+00:00\",\"status\":401,\"error\":\"Unauthorized\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "8.130.146.168", "port": 8001, "status": 401, "body": "{\"error\":{\"message\":\"Missing authorization header\",\"type\":\"api_error\",\"code\":401}}", "locked": true}
+{"ip": "8.130.113.84", "port": 5000, "status": 403, "body": "{\"error\":\"\\u8bf7\\u6c42\\u9a8c\\u8bc1\\u5931\\u8d25\"}\n", "locked": true}
+{"ip": "8.132.163.132", "port": 5000, "status": 401, "body": "{\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "8.133.167.212", "port": 8001, "status": 401, "body": "{\"detail\":\"authentication required: valid JWT or API key (anonymous access to model None is not allowed)\"}", "locked": true}
+{"ip": "8.133.167.212", "port": 8001, "status": 401, "body": "{\"detail\":\"authentication required: valid JWT or API key (anonymous access to model None is not allowed)\"}", "locked": true}
+{"ip": "8.134.70.128", "port": 5000, "status": 401, "body": "<script>alert('Fail to login: basic auth for ScrapydWeb has been enabled');</script>", "locked": true}
+{"ip": "8.134.114.244", "port": 8001, "status": 401, "body": "{\"error\":\"unauthorized\"}", "locked": true}
+{"ip": "8.134.157.176", "port": 8001, "status": 401, "body": "{\"timestamp\":1796295187576,\"status\":401,\"error\":\"Unauthorized\",\"message\":\"Full authentication is required to access this resource\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "8.134.159.144", "port": 8002, "status": 401, "body": "", "locked": true}
+{"ip": "8.134.212.36", "port": 8002, "status": 401, "body": "<!DOCTYPE html>\n<html>\n\n<head>\n    <title>Unauthorized</title>\n</head>\n\n<body>\n    <h1>Unauthorized</h1>\n    <p>\n        If you are the system administrator, you can configure the\n        <code>basicAuthUser</code> credentials by editing\n        <code>config.yaml</code> in the root directory of your installation.\n    </p>\n</body>\n\n</html>\n", "locked": true}
+{"ip": "8.134.19.188", "port": 5000, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "8.134.83.204", "port": 8001, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>openresty</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "8.135.0.80", "port": 7860, "status": 401, "body": "\u9700\u8981\u767b\u5f55", "locked": true}
+{"ip": "8.135.41.48", "port": 8002, "status": 401, "body": "{\"detail\":\"Invalid API Key\"}\n", "locked": true}
+{"ip": "8.136.108.124", "port": 8002, "status": 401, "body": "<html><body><h1>Need user name or password. </h1></body></html>", "locked": true}
+{"ip": "8.136.108.124", "port": 8001, "status": 401, "body": "<html><body><h1>Need user name or password. </h1></body></html>", "locked": true}
+{"ip": "8.136.116.216", "port": 8002, "status": 401, "body": "{\"error\":\"unauthorized\"}", "locked": true}
+{"ip": "8.137.12.224", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "8.137.140.16", "port": 8001, "status": 403, "body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\r\n<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<h1>403 Forbidden</h1>\r\n<p>You don't have permission to access the URL on this server.<hr/>Powered by Tengine</body>\r\n</html>\r\n", "locked": true}
+{"ip": "8.137.154.252", "port": 8002, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script id='redirect' data-redirect-url='/login?from=%2Fv1%2Fmodels' src='/static/2797320e/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                             ", "locked": true}
+{"ip": "8.137.107.168", "port": 8001, "status": 403, "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied.</Message><Key>models</Key><BucketName>v1</BucketName><Resource>/v1/models</Resource><RequestId>18EDB92210989544</RequestId><HostId>90288001-23b3-45c1-87d6-e799d515cd0c</HostId></Error>", "locked": true}
+{"ip": "8.137.146.204", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "8.138.17.24", "port": 11435, "status": 401, "body": "{\"error\": {\"message\": \"\\u65e0\\u6548\\u7684 API Key\\u3002\\u8bf7\\u5728\\u8bf7\\u6c42\\u5934\\u91cc\\u5e26\\u4e0a Authorization: Bearer <key>\", \"type\": \"invalid_request_error\"}}", "locked": true}
+{"ip": "8.138.4.96", "port": 8002, "status": 401, "body": "{\"timestamp\":1796295426801,\"status\":401,\"error\":\"Unauthorized\",\"message\":\"\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "8.138.114.176", "port": 5000, "status": 401, "body": "Not authorized\n", "locked": true}
+{"ip": "8.138.157.188", "port": 8001, "status": 401, "body": "{\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "8.140.58.176", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "8.140.192.32", "port": 8001, "status": 401, "body": "{\"error\":{\"type\":\"Unauthorized\",\"message\":\"Invalid API key\"}}", "locked": true}
+{"ip": "8.141.8.76", "port": 8001, "status": 401, "body": "{\"detail\":\"\u7f3a\u5c11 API Key: \u8bf7\u901a\u8fc7\u8bf7\u6c42\u5934 X-MCP-API-Key \u6216\u67e5\u8be2\u53c2\u6570 api_key \u4f20\u9012\"}", "locked": true}
+{"ip": "8.144.229.80", "port": 5000, "status": 401, "body": "{\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "8.147.65.116", "port": 8001, "status": 401, "body": "{\"ok\": false, \"message\": \"token \u65e0\u6548\"}", "locked": true}
+{"ip": "8.145.42.32", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "8.146.238.76", "port": 8002, "status": 401, "body": "{\"timestamp\":\"2026-12-03T11:07:39.712+00:00\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "8.146.201.52", "port": 8001, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script id='redirect' data-redirect-url='/login?from=%2Fv1%2Fmodels' src='/static/00ac233c/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\nYou are authenticated as: anonymous\nGroups that you are in:\n  anonymous\nPermission you need to have (but didn't): hudson.model.Hudson.Read\n ... which is implied by: hudson.security.Permission.GenericRead\n ...", "locked": true}
+{"ip": "8.148.151.88", "port": 8001, "status": 401, "body": "", "locked": true}
+{"ip": "8.148.231.228", "port": 8002, "status": 401, "body": "{\"code\":401,\"msg\":\"\u6682\u672a\u767b\u5f55\u6216token\u5df2\u8fc7\u671f\",\"data\":null,\"success\":false}", "locked": true}
+{"ip": "8.148.231.228", "port": 8002, "status": 401, "body": "{\"code\":401,\"msg\":\"\u6682\u672a\u767b\u5f55\u6216token\u5df2\u8fc7\u671f\",\"data\":null,\"success\":false}", "locked": true}
+{"ip": "8.148.86.48", "port": 8001, "status": 401, "body": "{\"timestamp\":\"2026-12-03 19:09:50\",\"status\":401,\"error\":\"Unauthorized\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "8.149.240.64", "port": 8001, "status": 401, "body": "{\"timestamp\":\"2026-12-03 19:10:52\",\"status\":401,\"error\":\"Unauthorized\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "8.153.95.84", "port": 8001, "status": 401, "body": "<!DOCTYPE html>\n<html>\n\n<head>\n    <title>Unauthorized</title>\n</head>\n\n<body>\n    <h1>Unauthorized</h1>\n    <p>\n        If you are the system administrator, you can configure the\n        <code>basicAuthUser</code> credentials by editing\n        <code>config.yaml</code> in the root directory of your installation.\n    </p>\n</body>\n\n</html>\n", "locked": true}
+{"ip": "8.153.99.40", "port": 5000, "status": 401, "body": "", "locked": true}
+{"ip": "8.153.158.4", "port": 5000, "status": 401, "body": "{\"error\": \"\u672a\u63d0\u4f9b\u5408\u6cd5\u7684 API Key\"}", "locked": true}
+{"ip": "8.154.43.252", "port": 8001, "status": 403, "body": "<html><meta charset=\"utf-8\" /><title></title><div></div></html>\n<script> window.location.href =\"/v1/models\"; </script>\n", "locked": true}
+{"ip": "8.159.152.44", "port": 8003, "status": 401, "body": "{\n  \"message\":\"Unauthorized\"\n}", "locked": true}
+{"ip": "8.161.108.188", "port": 5000, "status": 401, "body": "{\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "8.161.209.32", "port": 5000, "status": 401, "body": "{\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "8.162.35.60", "port": 5000, "status": 401, "body": "{\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "8.163.107.232", "port": 8001, "status": 401, "body": "<!DOCTYPE html>\n<html>\n\n<head>\n    <title>Unauthorized</title>\n</head>\n\n<body>\n    <h1>Unauthorized</h1>\n    <p>\n        If you are the system administrator, you can configure the\n        <code>basicAuthUser</code> credentials by editing\n        <code>config.yaml</code> in the root directory of your installation.\n    </p>\n</body>\n\n</html>\n", "locked": true}
+{"ip": "8.163.65.128", "port": 8001, "status": 401, "body": "<!DOCTYPE html>\r\n<html>\r\n\r\n<head>\r\n    <title>Unauthorized</title>\r\n</head>\r\n\r\n<body>\r\n    <h1>Unauthorized</h1>\r\n    <p>\r\n        If you are the system administrator, you can configure the\r\n        <code>basicAuthUser</code> credentials by editing\r\n        <code>config.yaml</code> in the root directory of your installation.\r\n    </p>\r\n</body>\r\n\r\n</html>\r\n", "locked": true}
+{"ip": "8.168.23.104", "port": 5000, "status": 401, "body": "{\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "8.210.187.252", "port": 5000, "status": 401, "body": "", "locked": true}
+{"ip": "8.211.51.28", "port": 5000, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.213.134.248", "port": 8001, "status": 401, "body": "{\"error\":{\"message\":\"Invalid gateway API key.\",\"type\":\"unauthorized\",\"param\":null,\"code\":\"unauthorized\"}}", "locked": true}
+{"ip": "8.213.220.20", "port": 5000, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "8.213.230.120", "port": 5000, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "8.213.225.96", "port": 5000, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "8.213.230.36", "port": 5000, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "8.217.188.8", "port": 8003, "status": 401, "body": "{\"responseStatus\":\"UNAUTHORIZED\",\"version\":\"v1.9\",\"remark\":\"Username or password is incorrect.\"}", "locked": true}
+{"ip": "8.217.188.8", "port": 8001, "status": 401, "body": "{\"responseStatus\":\"UNAUTHORIZED\",\"version\":\"v1.9\",\"remark\":\"Username or password is incorrect.\"}", "locked": true}
+{"ip": "8.217.188.8", "port": 8002, "status": 401, "body": "{\"responseStatus\":\"UNAUTHORIZED\",\"version\":\"v1.9\",\"remark\":\"Username or password is incorrect.\"}", "locked": true}
+{"ip": "8.219.230.52", "port": 8001, "status": 401, "body": "{\"error\":\"missing authorization\"}", "locked": true}
+{"ip": "8.219.123.108", "port": 8001, "status": 401, "body": "unauthorized\n", "locked": true}
+{"ip": "8.219.168.68", "port": 8001, "status": 401, "body": "{\"error\":\"unauthorized\",\"message\":\"missing or invalid X-Agent-Token\"}", "locked": true}
