@@ -1,0 +1,49 @@
+name: recon28
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  recon:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39]
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: recon28
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Recon shard ${{ matrix.shard }}
+        env:
+          RECON_HARD: "45"
+        run: |
+          S=${{ matrix.shard }}
+          P=$(printf "%02d" $S)
+          python3 recon_keyed.py --file parts/part_$P.txt --workers 30 \
+            --output recon_$P.jsonl
+          echo "ROWS=$(wc -l < recon_$P.jsonl)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r28-${{ matrix.shard }}
+          path: recon_*.jsonl
+          if-no-files-found: ignore
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          mkdir -p r28_art/r28-${{ matrix.shard }}
+          cp recon_*.jsonl r28_art/r28-${{ matrix.shard }}/ 2>/dev/null || true
+          git add -A r28_art || true
+          git commit -m "recon28 shard ${{ matrix.shard }}" || true
+          git pull --rebase --autostash origin recon28 || true
+          git push origin HEAD:recon28 || true
