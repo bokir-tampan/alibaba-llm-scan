@@ -1,0 +1,46 @@
+name: lit25
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3]
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: lit25
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Probe LiteLLM shard ${{ matrix.shard }}
+        env:
+          PROBE_HARD: "30"
+        run: |
+          python3 probe_litellm.py --file lit/part_${{ matrix.shard }}.txt --workers 12 --output lit_${{ matrix.shard }}.jsonl
+          echo "ROWS=$(wc -l < lit_${{ matrix.shard }}.jsonl)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lit25-${{ matrix.shard }}
+          path: lit_${{ matrix.shard }}.jsonl
+          if-no-files-found: ignore
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          mkdir -p lit_art/lit25-${{ matrix.shard }}
+          cp lit_${{ matrix.shard }}.jsonl lit_art/lit25-${{ matrix.shard }}/ 2>/dev/null || true
+          git add -A lit_art || true
+          git commit -m "lit25 shard ${{ matrix.shard }}" || true
+          git pull --rebase --autostash origin lit25 || true
+          git push origin HEAD:lit25 || true
