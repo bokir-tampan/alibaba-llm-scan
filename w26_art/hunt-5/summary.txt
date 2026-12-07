@@ -1,0 +1,66 @@
+LLM gateway scan: 3809 target, 3809 respons
+
+open_relay         13
+farmable_noverify  7
+farmable_gated     1
+needs_key          216
+showcase           3
+not_gateway        2164
+dead               1401
+
+--- LAYAK PAKAI ---
+47.110.59.116:11434  open_relay  gpt-4o:latest
+47.74.46.81:11434  open_relay  gpt-3.5-turbo-0613
+47.88.11.3:5000  open_relay  gpt-3.5-turbo-0613
+47.88.12.18:5000  open_relay  gpt-3.5-turbo-0613
+8.215.15.163:9000  open_relay  gpt-3.5-turbo-0613
+8.215.195.140:5000  open_relay  gpt-3.5-turbo-0613
+8.215.196.154:8080  open_relay  gpt-3.5-turbo-0613
+8.215.202.243:9000  open_relay  gpt-3.5-turbo-0613
+8.215.204.122:8000  open_relay  gpt-3.5-turbo-0613
+8.215.204.146:8000  open_relay  gpt-3.5-turbo-0613
+8.215.204.59:9000  open_relay  gpt-3.5-turbo-0613
+8.215.3.250:8080  open_relay  gpt-3.5-turbo-0613
+8.215.59.238:11434  open_relay  gpt-3.5-turbo-0613
+
+--- SEMUA YANG PUNYA MODEL ---
+47.110.59.116:11434 models=25 verdict=open_relay gpt-4o:latest
+47.88.49.127:8080 models=14 verdict=showcase HTTP 401 {"message":"Missing authentication (x-api-key, x-go
+47.88.9.167:3000 models=13 verdict=showcase HTTP 405 
+47.74.24.91:8080 models=10 verdict=needs_key 
+43.128.151.168:11434 models=6 verdict=needs_key HTTP 500 {"error":{"message":"llama-server startup failed af
+47.74.17.117:8080 models=2 verdict=needs_key 
+47.74.46.81:11434 models=2 verdict=open_relay gpt-3.5-turbo-0613
+47.88.11.3:5000 models=2 verdict=open_relay gpt-3.5-turbo-0613
+47.88.12.18:5000 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.15.163:9000 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.195.140:5000 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.196.154:8080 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.202.243:9000 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.204.122:8000 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.204.146:8000 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.204.59:9000 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.3.250:8080 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.59.238:11434 models=2 verdict=open_relay gpt-3.5-turbo-0613
+47.110.86.45:11434 models=1 verdict=showcase 
+120.78.0.156:3000 models=0 verdict=not_gateway 
+120.78.0.214:8080 models=0 verdict=not_gateway 
+120.78.0.6:8080 models=0 verdict=not_gateway 
+120.78.1.148:9000 models=0 verdict=needs_key 
+120.78.1.196:8080 models=0 verdict=not_gateway 
+120.78.10.20:8080 models=0 verdict=needs_key 
+120.78.12.112:8080 models=0 verdict=not_gateway 
+120.78.120.108:8080 models=0 verdict=dead 
+120.78.120.244:8080 models=0 verdict=needs_key 
+120.78.121.123:8080 models=0 verdict=needs_key 
+120.78.121.190:9000 models=0 verdict=needs_key 
+120.78.122.100:3000 models=0 verdict=needs_key 
+120.78.122.202:8080 models=0 verdict=not_gateway 
+120.78.123.139:8080 models=0 verdict=not_gateway 
+120.78.123.55:8000 models=0 verdict=not_gateway 
+120.78.124.146:9000 models=0 verdict=not_gateway 
+120.78.124.7:3001 models=0 verdict=not_gateway 
+120.78.125.160:8080 models=0 verdict=needs_key 
+120.78.125.5:8080 models=0 verdict=needs_key 
+120.78.126.161:3000 models=0 verdict=not_gateway 
+120.78.126.226:9000 models=0 verdict=needs_key 
