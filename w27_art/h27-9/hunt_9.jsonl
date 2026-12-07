@@ -1,0 +1,25 @@
+{"ip": "101.200.243.75", "port": "8081", "n_models": 4, "verdict": "showcase", "note": "", "ms": 1363}
+{"ip": "114.215.125.102", "port": "8090", "n_models": 4, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "open_relay", "working_model": "qwen2.5:3b", "sample": "MERAHPUTIH12345", "ms": 22337}
+{"ip": "118.31.56.188", "port": "8088", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2295}
+{"ip": "120.77.101.251", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2454}
+{"ip": "121.41.99.208", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2404}
+{"ip": "123.57.134.58", "port": "8081", "n_models": 12, "newapi": {"system_name": "Easy Router", "email_verification": false, "turnstile_check": false, "github_oauth": false, "linuxdo_oauth": false, "wechat_login": false, "telegram_oauth": false, "oidc_enabled": true, "discord_oauth": false, "quota_per_unit": 500000, "usd_exchange_rate": 7.3, "top_up_link": "", "announcements": [], "bonus_mention": []}, "verdict": "open_relay", "working_model": "gpt-5.5", "sample": "hi", "ms": 1841}
+{"ip": "139.224.191.171", "port": "4000", "n_models": 8, "verdict": "showcase", "note": "HTTP 404 {\"detail\":\"Not Found\"}", "ms": 2753}
+{"ip": "39.101.128.195", "port": "8088", "n_models": 28, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"model_api_key_required\",\"message\":\"模型调用必须选择并携带 API Key，请先在「网关 Key」页创建并启用", "ms": 3210}
+{"ip": "39.108.39.33", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2366}
+{"ip": "47.100.160.59", "port": "20128", "n_models": 357, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"Missing API key\",\"type\":\"authentication_error\",\"code\":\"invalid_api_ke", "ms": 3047}
+{"ip": "47.104.128.159", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2427}
+{"ip": "47.108.195.138", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2482}
+{"ip": "47.111.170.224", "port": "8081", "n_models": 17, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"message\":\"No available accounts\",\"type\":\"server_error\"}} ", "ms": 2867}
+{"ip": "47.119.130.127", "port": "9001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2579}
+{"ip": "47.243.5.39", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1960}
+{"ip": "47.254.127.173", "port": "8081", "n_models": 10, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"Invalid proxy API key\",\"type\":\"invalid_request_error\",\"param\":null,\"c", "ms": 785}
+{"ip": "47.77.43.56", "port": "8081", "n_models": 0, "verdict": "not_gateway", "title": ""}
+{"ip": "47.89.242.132", "port": "8081", "n_models": 21, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"message\":\"No available accounts\",\"type\":\"server_error\"}} ", "ms": 775}
+{"ip": "47.97.251.204", "port": "8090", "n_models": 12, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "HTTP 401 {\"error\":{\"message\":\"unauthorized\",\"type\":\"api_error\",\"param\":null,\"code\":null}} ", "ms": 4326}
+{"ip": "60.205.94.153", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2460}
+{"ip": "8.134.11.88", "port": "8090", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1335}
+{"ip": "8.136.44.225", "port": "7000", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2391}
+{"ip": "8.140.254.18", "port": "8090", "n_models": 4, "verdict": "showcase", "note": "HTTP 404 ", "ms": 2877}
+{"ip": "8.147.66.93", "port": "9001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2407}
+{"ip": "8.163.58.39", "port": "8081", "n_models": 117, "verdict": "showcase", "note": "HTTP 500 {\"msg\":\"请求未携带有效的鉴权信息，请使用 x-api-key 或 Authorization Bearer header\",\"code\":500,\"data\":null,\"", "ms": 2973}
