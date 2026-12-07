@@ -1,0 +1,63 @@
+name: wave25-probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wave25
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: pip install -q aiohttp
+
+      - name: Full sweep shard ${{ matrix.shard }}
+        env:
+          SHARD: ${{ matrix.shard }}
+          SHARDS: "20"
+          IP_MODE: "all"
+          PORT_RANGE: "4000,1234,8081,8088,8090,3001,9001,5001"
+          PREFIX_JSON: "alibaba_pfx.json"
+          CONC: "900"
+          TO: "1.0"
+          OUT: "w25_hits_${{ matrix.shard }}.jsonl"
+        run: python3 gen_portsweep.py
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: w25-${{ matrix.shard }}
+          path: |
+            w25_hits_${{ matrix.shard }}.jsonl
+            w25_hits_${{ matrix.shard }}.jsonl.locked
+          if-no-files-found: ignore
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          BR="wave25"
+          mkdir -p w25_art/w25-${{ matrix.shard }}
+          cp w25_hits_${{ matrix.shard }}.jsonl w25_art/w25-${{ matrix.shard }}/ 2>/dev/null || true
+          cp w25_hits_${{ matrix.shard }}.jsonl.locked w25_art/w25-${{ matrix.shard }}/ 2>/dev/null || true
+          git add -A w25_art || true
+          git commit -m "wave25 shard ${{ matrix.shard }}" || true
+          git pull --rebase --autostash origin "$BR" || true
+          git push origin HEAD:"$BR" || true
