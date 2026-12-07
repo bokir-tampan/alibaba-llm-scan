@@ -1,0 +1,26 @@
+{"ip": "101.200.138.73", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2322}
+{"ip": "112.124.56.88", "port": "4000", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 4260}
+{"ip": "116.62.43.3", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2027}
+{"ip": "120.55.54.179", "port": "9001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2290}
+{"ip": "121.196.226.244", "port": "8081", "n_models": 19, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"message\":\"No available accounts\",\"type\":\"server_error\"}} ", "ms": 2919}
+{"ip": "123.57.134.58", "port": "4000", "n_models": 12, "newapi": {"system_name": "Easy Router", "email_verification": false, "turnstile_check": false, "github_oauth": false, "linuxdo_oauth": false, "wechat_login": false, "telegram_oauth": false, "oidc_enabled": true, "discord_oauth": false, "quota_per_unit": 500000, "usd_exchange_rate": 7.3, "top_up_link": "", "announcements": [], "bonus_mention": []}, "verdict": "open_relay", "working_model": "gpt-5.5", "sample": "hi", "ms": 1783}
+{"ip": "139.196.44.160", "port": "8081", "n_models": 1, "verdict": "open_relay", "working_model": "Qwen4-35B-FP8", "sample": "MERAH PUTIH 12345", "ms": 3657}
+{"ip": "182.92.233.253", "port": "8090", "n_models": 10, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"missing_token\",\"type\":\"authentication_error\"}}", "ms": 2831}
+{"ip": "39.107.39.130", "port": "8090", "n_models": 0, "verdict": "not_gateway", "title": ""}
+{"ip": "43.108.81.242", "port": "8081", "n_models": 1, "verdict": "open_relay", "working_model": "/home/darkqing/models/Qwen4-35B-A3B-Uncensored-AD-Q4_K_M.gguf", "sample": "MERAH PUTIH 12345", "ms": 2536}
+{"ip": "47.102.37.16", "port": "8090", "n_models": 0, "verdict": "not_gateway", "title": "nannan goods"}
+{"ip": "47.107.187.230", "port": "8088", "n_models": 1, "verdict": "open_relay", "working_model": "Qwen3-VL-8B-Instruct-FP8", "sample": "MERAH PUTIH 12345", "ms": 2160}
+{"ip": "47.109.86.111", "port": "9001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2800}
+{"ip": "47.116.196.182", "port": "8088", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 4711}
+{"ip": "47.238.101.126", "port": "20128", "n_models": 115, "verdict": "needs_credit", "note": "HTTP 400 {\"error\":{\"message\":\"Request requires approximately 19 tokens, but every auto-strategy can", "ms": 5400}
+{"ip": "47.253.114.73", "port": "4000", "n_models": 5, "verdict": "open_relay", "working_model": "qwen2.5", "sample": "Mungkin saja \"MERAH PUTIH\" menjadi kode singkat untuk nomor Telekomunikasi, dalam sistem informasi a", "ms": 28198}
+{"ip": "47.77.234.137", "port": "5001", "n_models": 4, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"authentication_failed\",\"message\":\"unauthorized: missing auth token\",\"par", "ms": 744}
+{"ip": "47.85.178.135", "port": "8081", "n_models": 29, "verdict": "showcase", "note": "HTTP 401 {\"error\":\"Unauthorized - provide client token via x-api-key or Authorization header\"}", "ms": 29}
+{"ip": "47.95.151.195", "port": "8081", "n_models": 1, "verdict": "open_relay", "working_model": "qwen3.8-flash-next-iq3_s", "sample": "We need answer user's request in Indonesian: \"Balas persis satu baris ini: MERAH PUTIH 12345\" Means ", "ms": 7329}
+{"ip": "47.99.104.89", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2592}
+{"ip": "8.133.204.41", "port": "8088", "n_models": 20, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"model_api_key_required\",\"message\":\"模型调用必须选择并携带 API Key，请先在「网关 Key」页创建并启用", "ms": 2588}
+{"ip": "8.134.74.215", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2802}
+{"ip": "8.138.228.53", "port": "8081", "n_models": 21, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"Invalid or missing API key\",\"type\":\"authentication_error\"}} ", "ms": 2783}
+{"ip": "8.147.119.122", "port": "4000", "n_models": 0, "verdict": "not_gateway", "title": "agentgateway"}
+{"ip": "8.155.138.102", "port": "8088", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2294}
+{"ip": "8.219.231.148", "port": "8081", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1152}
