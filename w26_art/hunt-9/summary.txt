@@ -1,0 +1,64 @@
+LLM gateway scan: 3809 target, 3809 respons
+
+open_relay         11
+farmable_noverify  3
+farmable_gated     2
+needs_key          205
+showcase           4
+not_gateway        2199
+dead               1380
+
+--- LAYAK PAKAI ---
+47.74.46.81:5000  open_relay  gpt-3.5-turbo-0613
+47.88.30.45:8080  open_relay  gpt-3.5-turbo-0613
+8.215.12.103:3001  open_relay  gpt-3.5-turbo-0613
+8.215.15.163:1234  open_relay  gpt-3.5-turbo-0613
+8.215.196.154:11434  open_relay  gpt-3.5-turbo-0613
+8.215.198.154:3001  open_relay  gpt-3.5-turbo-0613
+8.215.202.243:1234  open_relay  gpt-3.5-turbo-0613
+8.215.204.59:1234  open_relay  gpt-3.5-turbo-0613
+8.215.3.250:11434  open_relay  gpt-3.5-turbo-0613
+8.215.58.186:3001  open_relay  gpt-3.5-turbo-0613
+8.215.59.238:5000  open_relay  gpt-3.5-turbo-0613
+
+--- SEMUA YANG PUNYA MODEL ---
+8.215.54.178:8000 models=10 verdict=showcase HTTP 401 {"error":{"code":"authentication_failed","message":
+47.88.49.22:8000 models=7 verdict=needs_key 
+8.215.25.90:8080 models=7 verdict=showcase HTTP 401 {"error":{"message":"Invalid API Key","type":"authe
+47.110.35.117:8000 models=4 verdict=showcase HTTP 404 {"type":"error","error":{"type":"not_found_error","
+120.78.165.164:8000 models=2 verdict=showcase 
+47.74.1.214:8080 models=2 verdict=needs_key 
+47.74.46.81:5000 models=2 verdict=open_relay gpt-3.5-turbo-0613
+47.88.30.45:8080 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.12.103:3001 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.15.163:1234 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.196.154:11434 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.198.154:3001 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.202.243:1234 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.204.59:1234 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.3.250:11434 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.58.186:3001 models=2 verdict=open_relay gpt-3.5-turbo-0613
+8.215.59.238:5000 models=2 verdict=open_relay gpt-3.5-turbo-0613
+120.78.0.165:8080 models=0 verdict=not_gateway 
+120.78.0.248:9000 models=0 verdict=needs_key 
+120.78.1.11:3000 models=0 verdict=needs_key 
+120.78.1.159:8080 models=0 verdict=not_gateway 
+120.78.1.250:9000 models=0 verdict=needs_key 
+120.78.10.93:5000 models=0 verdict=not_gateway 
+120.78.12.194:8080 models=0 verdict=dead 
+120.78.120.151:8080 models=0 verdict=needs_key 
+120.78.120.39:8080 models=0 verdict=needs_key 
+120.78.121.127:9000 models=0 verdict=needs_key 
+120.78.121.235:9000 models=0 verdict=needs_key 
+120.78.122.150:8080 models=0 verdict=not_gateway 
+120.78.122.31:5000 models=0 verdict=dead 
+120.78.123.197:8080 models=0 verdict=not_gateway 
+120.78.123.8:8080 models=0 verdict=not_gateway 
+120.78.124.177:3000 models=0 verdict=not_gateway 
+120.78.124.89:8080 models=0 verdict=dead 
+120.78.125.227:9000 models=0 verdict=not_gateway 
+120.78.126.105:5000 models=0 verdict=dead 
+120.78.126.197:5000 models=0 verdict=not_gateway 
+120.78.126.50:8080 models=0 verdict=not_gateway 
+120.78.127.211:8080 models=0 verdict=not_gateway 
+120.78.128.105:8080 models=0 verdict=needs_key 
