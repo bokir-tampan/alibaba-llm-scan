@@ -1,0 +1,91 @@
+name: wave26
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  portscan:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wave26
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: TCP port scan /18 shard ${{ matrix.shard }}
+        run: |
+          S=${{ matrix.shard }}
+          P=$(printf "%02d" $S)
+          python3 masscan_lite.py --cidr cidrs/part_$P.txt --out ps_$P.txt \
+            --workers 500 --ports "3000,3001,8000,8080,11434,1234,5000,9000"
+          echo "OPEN_$P=$(wc -l < ps_$P.txt)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ps-${{ matrix.shard }}
+          path: ps_*.txt
+          if-no-files-found: ignore
+
+  hunt:
+    needs: portscan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9]
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wave26
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ps-*
+          merge-multiple: true
+          path: ps
+      - name: Merge + shard open ports
+        run: |
+          cat ps/*.txt 2>/dev/null | grep -E '^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+$' | sort -u > all_open.txt
+          echo "TOTAL_OPEN=$(wc -l < all_open.txt)"
+          python3 -c "import os;S=${{ matrix.shard }};N=10;L=[l.strip() for l in open('all_open.txt') if l.strip()];open('shard_%d.txt'%S,'w').write('\n'.join(L[S::N])+'\n');print('shard',S,len(L[S::N]))"
+      - name: LLM hunt shard ${{ matrix.shard }}
+        env:
+          HUNT_HARD: "90"
+        run: |
+          python3 llm_hunt.py --file shard_${{ matrix.shard }}.txt \
+            --workers 60 --timeout 30 \
+            --prompt "Balas persis satu baris ini: MERAH PUTIH 12345" \
+            --output hunt_${{ matrix.shard }}.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hunt-${{ matrix.shard }}
+          path: |
+            hunt_${{ matrix.shard }}.jsonl
+            all_open.txt
+            llm_summary.txt
+          if-no-files-found: ignore
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          mkdir -p w26_art/hunt-${{ matrix.shard }}
+          cp hunt_${{ matrix.shard }}.jsonl w26_art/hunt-${{ matrix.shard }}/ 2>/dev/null || true
+          cp llm_summary.txt w26_art/hunt-${{ matrix.shard }}/summary.txt 2>/dev/null || true
+          git add -A w26_art || true
+          git commit -m "wave26 hunt shard ${{ matrix.shard }}" || true
+          git pull --rebase --autostash origin wave26 || true
+          git push origin HEAD:wave26 || true
