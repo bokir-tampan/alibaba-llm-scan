@@ -1,0 +1,47 @@
+name: reg34
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  farm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: reg34
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Register + quota (llm_hunt --farm)
+        env:
+          HUNT_HARD: "90"
+        run: |
+          python3 llm_hunt.py --file targets.txt --workers 8 --timeout 25 --farm             --prompt "Balas persis satu baris ini: MERAH PUTIH 12345"             --output reg.jsonl
+      - name: Ambil key + uji generate
+        run: |
+          python3 keygrab.py --file reg.jsonl --workers 6 --output keys.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reg34
+          path: |
+            reg.jsonl
+            keys.jsonl
+            llm_summary.txt
+          if-no-files-found: ignore
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          mkdir -p reg34_art
+          cp reg.jsonl keys.jsonl reg34_art/ 2>/dev/null || true
+          git add -A reg34_art || true
+          git commit -m "reg34 hasil" || true
+          git pull --rebase --autostash origin reg34 || true
+          git push origin HEAD:reg34 || true
