@@ -1,0 +1,26 @@
+{"ip": "101.133.236.171", "port": "7000", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1115}
+{"ip": "106.14.37.165", "port": "8081", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1066}
+{"ip": "115.29.204.234", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2001}
+{"ip": "120.26.89.234", "port": "8088", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1996}
+{"ip": "120.79.198.100", "port": "5001", "n_models": 1, "verdict": "showcase", "note": "content is error text: <think>\nOkay, the user wants me to respond exactly one line to \"MERAH PUTIH 1234", "ms": 4490}
+{"ip": "123.56.253.188", "port": "8088", "n_models": 0, "verdict": "not_gateway", "title": "网关管理中心"}
+{"ip": "139.196.167.203", "port": "8081", "n_models": 20, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"请提供有效的API Key或登录凭证\",\"type\":\"authentication_error\",\"param\":null,\"code\"", "ms": 3057}
+{"ip": "182.92.107.159", "port": "8081", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1138}
+{"ip": "39.106.166.185", "port": "4000", "n_models": 5, "verdict": "showcase", "note": "HTTP 401 {\"error\": {\"message\": \"Invalid API key\", \"type\": \"authentication_error\"}}", "ms": 2587}
+{"ip": "39.97.241.186", "port": "8090", "n_models": 4, "verdict": "showcase", "note": "", "ms": 1215}
+{"ip": "47.102.209.208", "port": "8081", "n_models": 2, "verdict": "showcase", "note": "HTTP 401 {\"detail\":\"missing api key\"}", "ms": 1961}
+{"ip": "47.106.68.117", "port": "8088", "n_models": 176, "verdict": "showcase", "note": "HTTP 502 {\"error\":{\"message\":\"所有候选免费渠道请求均失败。详情如下：\\n[onomeo] 缺少 API Key（请在后台或环境变量配置 ONOMEO_API_KEY）\"", "ms": 5160}
+{"ip": "47.109.187.147", "port": "5001", "n_models": 6, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"authentication_failed\",\"message\":\"unauthorized: missing auth token\",\"par", "ms": 2656}
+{"ip": "47.115.146.118", "port": "4000", "n_models": 1, "verdict": "showcase", "note": "HTTP 402 {\"error\":{\"message\":\"Insufficient Balance (request_id: e8e18dbc-c212-4102-bd39-b4c11b86d7b", "ms": 1919}
+{"ip": "47.236.0.97", "port": "20128", "n_models": 44, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"[codex/gpt-5.2] [401]: {\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Could no", "ms": 11747}
+{"ip": "47.251.175.236", "port": "4000", "n_models": 3, "verdict": "showcase", "note": "HTTP 403 {\"error\":{\"message\":\"litellm.APIError: APIError: OpenAIException - Insufficient account ba", "ms": 56288}
+{"ip": "47.76.44.238", "port": "8090", "n_models": 7, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "open_relay", "working_model": "qwen3-8b", "sample": "Okay, the user wants me to balance this line: \"MERAH PUTIH 12345\". Let me break it down. First, I ne", "ms": 15411}
+{"ip": "47.83.159.3", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1597}
+{"ip": "47.94.80.207", "port": "8088", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2472}
+{"ip": "47.98.225.70", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1971}
+{"ip": "8.130.25.135", "port": "9001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2921}
+{"ip": "8.134.204.110", "port": "20128", "n_models": 69, "verdict": "showcase", "note": "HTTP 403 {\"error\":{\"message\":\"[openai-compatible-chat-032f665c-0788-4fab-932c-a1fcdaeec6ee/xopkimik", "ms": 21478}
+{"ip": "8.138.186.7", "port": "7000", "n_models": 5, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "empty choices", "ms": 3765}
+{"ip": "8.145.44.114", "port": "8081", "n_models": 48, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "open_relay", "working_model": "qwen3.5-0.8b", "sample": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: \"MERAH PUTIH 12345\" (Malay/English mi", "ms": 12343}
+{"ip": "8.149.243.50", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2027}
+{"ip": "8.218.127.230", "port": "8090", "n_models": 17, "verdict": "showcase", "note": "HTTP 401 {\"message\":\"Missing authentication (x-api-key, x-goog-api-key, Authorization header, or ke", "ms": 1970}
