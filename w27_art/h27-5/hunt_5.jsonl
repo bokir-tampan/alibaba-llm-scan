@@ -1,0 +1,26 @@
+{"ip": "101.200.137.138", "port": "8081", "n_models": 16, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"Invalid or missing API key\",\"type\":\"authentication_error\"}} ", "ms": 2914}
+{"ip": "106.15.176.142", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2262}
+{"ip": "116.62.110.122", "port": "4000", "n_models": 0, "verdict": "not_gateway", "title": "agentgateway"}
+{"ip": "120.55.39.190", "port": "8088", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2338}
+{"ip": "120.79.2.203", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2438}
+{"ip": "123.57.134.252", "port": "4000", "n_models": 5, "verdict": "showcase", "note": "HTTP 0 timed out", "ms": 28773}
+{"ip": "139.196.195.156", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2298}
+{"ip": "182.92.214.12", "port": "20128", "n_models": 5, "verdict": "showcase", "note": "", "ms": 1467}
+{"ip": "39.107.31.200", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2412}
+{"ip": "39.99.154.47", "port": "8081", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1430}
+{"ip": "47.102.213.54", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2263}
+{"ip": "47.107.169.195", "port": "8081", "n_models": 0, "verdict": "not_gateway", "title": "DeepSeek Harness"}
+{"ip": "47.109.189.104", "port": "5001", "n_models": 10, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"authentication_failed\",\"message\":\"unauthorized: missing auth token\",\"par", "ms": 3067}
+{"ip": "47.116.191.109", "port": "7000", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1269}
+{"ip": "47.237.138.66", "port": "9001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2121}
+{"ip": "47.251.28.174", "port": "20128", "n_models": 115, "verdict": "needs_credit", "note": "HTTP 400 {\"error\":{\"message\":\"Request requires approximately 19 tokens, but every auto-strategy can", "ms": 3726}
+{"ip": "47.77.204.87", "port": "4000", "n_models": 169, "verdict": "showcase", "note": "HTTP 401 {\"request_id\":\"2b5fd86b-d672-47e3-9ec6-936fbb7aaf0c\",\"code\":401,\"message\":\"Missing authori", "ms": 943}
+{"ip": "47.85.176.162", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 98}
+{"ip": "47.95.1.191", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2739}
+{"ip": "47.99.102.109", "port": "8081", "n_models": 2, "verdict": "showcase", "note": "HTTP 401 {\"error\":\"Unauthorized\"}", "ms": 2289}
+{"ip": "8.130.39.49", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2491}
+{"ip": "8.134.67.81", "port": "5001", "n_models": 10, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"authentication_failed\",\"message\":\"unauthorized: missing auth token\",\"par", "ms": 2823}
+{"ip": "8.138.202.8", "port": "8088", "n_models": 0, "verdict": "not_gateway", "title": "DF Admin"}
+{"ip": "8.145.57.111", "port": "4000", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2470}
+{"ip": "8.152.203.61", "port": "4000", "n_models": 1, "verdict": "showcase", "note": "HTTP 404 {\"error\": \"Not found\"}", "ms": 1925}
+{"ip": "8.219.102.107", "port": "8090", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1173}
