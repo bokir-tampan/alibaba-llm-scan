@@ -1,0 +1,26 @@
+{"ip": "101.132.100.170", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1718}
+{"ip": "101.200.75.174", "port": "9001", "n_models": 3, "verdict": "showcase", "note": "HTTP 500 {\"error\":{\"message\":\"litellm.InternalServerError: InternalServerError: Hosted_vllmExceptio", "ms": 11568}
+{"ip": "114.55.132.84", "port": "5001", "n_models": 4, "verdict": "showcase", "note": "HTTP 401 {\"error\":\"Unauthorized: missing Bearer token.\"}", "ms": 2239}
+{"ip": "119.23.151.34", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1912}
+{"ip": "120.77.158.112", "port": "8081", "n_models": 6, "verdict": "showcase", "note": "HTTP 401 {\"error\": {\"code\": \"\", \"message\": \"Invalid token (request id: 202612070904182940824558268d", "ms": 4391}
+{"ip": "121.41.99.208", "port": "8088", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1869}
+{"ip": "123.57.166.243", "port": "8081", "n_models": 2, "verdict": "showcase", "note": "HTTP 401 {\"code\":401,\"error\":\"{\\r\\n  \\\"message\\\": \\\"Bad credentials\\\",\\r\\n  \\\"documentation_url\\\": ", "ms": 2694}
+{"ip": "139.224.205.94", "port": "8081", "n_models": 10, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "", "ms": 982}
+{"ip": "39.101.200.0", "port": "5001", "n_models": 10, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"authentication_failed\",\"message\":\"unauthorized: missing auth token\",\"par", "ms": 2498}
+{"ip": "39.108.60.192", "port": "5001", "n_models": 10, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"authentication_failed\",\"message\":\"unauthorized: missing auth token\",\"par", "ms": 2183}
+{"ip": "47.101.172.94", "port": "8081", "n_models": 5, "verdict": "open_relay", "working_model": "gpt-4o", "sample": "Hello! How can I help you today?", "ms": 1411}
+{"ip": "47.104.236.120", "port": "9001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1931}
+{"ip": "47.108.20.36", "port": "8090", "n_models": 2, "verdict": "showcase", "note": "HTTP 401 {\"error\": {\"message\": \"invalid api key\", \"type\": \"invalid_request_error\"}}", "ms": 2054}
+{"ip": "47.112.18.44", "port": "5001", "n_models": 12, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"authentication_failed\",\"message\":\"unauthorized: missing auth token\",\"par", "ms": 2204}
+{"ip": "47.119.155.65", "port": "8081", "n_models": 1, "verdict": "open_relay", "working_model": "/opt/llama/models/qwen2.5-3b-instruct-q4_k_m.gguf", "sample": "Merah putih 12345", "ms": 11243}
+{"ip": "47.244.14.103", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 13143}
+{"ip": "47.254.240.79", "port": "8081", "n_models": 7, "verdict": "open_relay", "working_model": "gemini-auto", "sample": "MERAH PUTIH 12345", "ms": 5219}
+{"ip": "47.77.66.43", "port": "8081", "n_models": 0, "verdict": "not_gateway", "title": ""}
+{"ip": "47.91.146.208", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1667}
+{"ip": "47.97.8.17", "port": "8081", "n_models": 1, "verdict": "open_relay", "working_model": "qwen3.8-flash-next-iq3_xxs", "sample": "MERAH PUTIH", "ms": 4504}
+{"ip": "8.129.13.42", "port": "20128", "n_models": 25, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"Missing API key\",\"type\":\"authentication_error\",\"code\":\"invalid_api_ke", "ms": 2322}
+{"ip": "8.134.144.202", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1777}
+{"ip": "8.137.124.192", "port": "8088", "n_models": 0, "verdict": "not_gateway", "title": "登 录"}
+{"ip": "8.140.55.126", "port": "5001", "n_models": 4, "verdict": "showcase", "note": "HTTP 401 {\"error\":\"Unauthorized: missing Bearer token.\"}", "ms": 2311}
+{"ip": "8.148.14.220", "port": "4000", "n_models": 1, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "", "ms": 1070}
+{"ip": "8.163.8.96", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1784}
