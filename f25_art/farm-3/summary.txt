@@ -1,0 +1,54 @@
+LLM gateway scan: 148 target, 148 respons
+
+farm_bonus         5
+farmable_zero      137
+register_blocked   6
+
+--- LAYAK PAKAI ---
+47.99.75.193:3000  farm_bonus  []
+47.95.9.92:3000  farm_bonus  []
+47.103.117.145:3000  farm_bonus  []
+47.104.129.194:3000  farm_bonus  []
+8.138.5.162:3000  farm_bonus  []
+
+--- SEMUA YANG PUNYA MODEL ---
+8.212.28.131:8080 models=0 verdict=farmable_zero 
+8.130.66.102:3000 models=0 verdict=farmable_zero 
+8.166.123.120:3000 models=0 verdict=register_blocked 
+8.141.10.232:3000 models=0 verdict=farmable_zero 
+118.178.58.162:3000 models=0 verdict=farmable_zero 
+47.100.90.107:3000 models=0 verdict=farmable_zero 
+47.99.75.193:3000 models=0 verdict=farm_bonus 
+134.175.224.158:8080 models=0 verdict=farmable_zero 
+101.200.121.204:3000 models=0 verdict=farmable_zero 
+8.141.101.24:3000 models=0 verdict=farmable_zero 
+47.96.26.192:3000 models=0 verdict=farmable_zero 
+47.119.166.61:3000 models=0 verdict=farmable_zero 
+47.253.15.107:3000 models=0 verdict=farmable_zero 
+8.140.26.81:3000 models=0 verdict=farmable_zero 
+8.160.170.183:3000 models=0 verdict=farmable_zero 
+39.106.93.151:3000 models=0 verdict=farmable_zero 
+106.15.205.56:3000 models=0 verdict=farmable_zero 
+39.107.36.184:3000 models=0 verdict=farmable_zero 
+182.92.112.65:3000 models=0 verdict=farmable_zero 
+8.145.50.254:3000 models=0 verdict=farmable_zero 
+120.24.86.32:3000 models=0 verdict=farmable_zero 
+43.133.61.230:8080 models=0 verdict=farmable_zero 
+120.27.198.86:3000 models=0 verdict=farmable_zero 
+47.111.126.192:3000 models=0 verdict=farmable_zero 
+123.56.235.19:3000 models=0 verdict=farmable_zero 
+47.97.50.66:3000 models=0 verdict=farmable_zero 
+8.218.155.3:3000 models=0 verdict=farmable_zero 
+39.103.125.231:3000 models=0 verdict=farmable_zero 
+112.126.95.122:8080 models=0 verdict=farmable_zero 
+8.163.42.199:3000 models=0 verdict=farmable_zero 
+47.101.151.168:3000 models=0 verdict=farmable_zero 
+60.205.209.165:3000 models=0 verdict=farmable_zero 
+8.148.87.52:3000 models=0 verdict=farmable_zero 
+8.160.165.7:3000 models=0 verdict=farmable_zero 
+47.115.74.162:3000 models=0 verdict=farmable_zero 
+47.105.50.87:3000 models=0 verdict=farmable_zero 
+47.93.199.139:3000 models=0 verdict=farmable_zero 
+8.216.50.14:3000 models=0 verdict=farmable_zero 
+60.205.223.164:3000 models=0 verdict=farmable_zero 
+47.90.253.21:3000 models=0 verdict=farmable_zero 
