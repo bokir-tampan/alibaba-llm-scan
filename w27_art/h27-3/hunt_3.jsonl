@@ -1,0 +1,26 @@
+{"ip": "101.133.235.0", "port": "8081", "n_models": 1, "verdict": "showcase", "note": "HTTP 0 timed out", "ms": 26265}
+{"ip": "101.37.35.114", "port": "8088", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1797}
+{"ip": "115.29.200.41", "port": "8088", "n_models": 0, "verdict": "not_gateway", "title": "Dash"}
+{"ip": "120.26.219.220", "port": "8081", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1020}
+{"ip": "120.79.143.38", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1830}
+{"ip": "123.56.202.87", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1937}
+{"ip": "139.129.21.77", "port": "8088", "n_models": 0, "verdict": "not_gateway", "title": "DF Admin"}
+{"ip": "149.129.212.226", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1989}
+{"ip": "39.104.18.179", "port": "9001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2031}
+{"ip": "39.97.170.58", "port": "9001", "n_models": 3, "verdict": "open_relay", "working_model": "qwen3.6-27b", "sample": "MERAH PUTIH 12345", "ms": 1748}
+{"ip": "47.102.124.67", "port": "8090", "n_models": 3, "verdict": "showcase", "note": "HTTP 404 {\"detail\":\"Not Found\"}", "ms": 2210}
+{"ip": "47.106.183.48", "port": "8090", "n_models": 82, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"Unauthorized\"}}", "ms": 2255}
+{"ip": "47.108.75.226", "port": "5001", "n_models": 10, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"authentication_failed\",\"message\":\"unauthorized: missing auth token\",\"par", "ms": 2530}
+{"ip": "47.114.108.255", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1891}
+{"ip": "47.122.123.171", "port": "8081", "n_models": 2, "verdict": "showcase", "note": "", "ms": 1031}
+{"ip": "47.251.117.191", "port": "8081", "n_models": 0, "verdict": "not_gateway", "title": ""}
+{"ip": "47.57.239.100", "port": "8081", "n_models": 0, "verdict": "not_gateway", "title": "My Yii Application"}
+{"ip": "47.83.150.101", "port": "5001", "n_models": 4, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"authentication_failed\",\"message\":\"unauthorized: missing auth token\",\"par", "ms": 1764}
+{"ip": "47.94.56.190", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1872}
+{"ip": "47.98.214.154", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1806}
+{"ip": "8.130.24.27", "port": "8090", "n_models": 5, "verdict": "showcase", "note": "HTTP 0 timed out", "ms": 76811}
+{"ip": "8.134.192.92", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1819}
+{"ip": "8.138.134.83", "port": "8090", "n_models": 1, "verdict": "open_relay", "working_model": "qwen3.8-flash-next", "sample": "MERAH PUT", "ms": 3995}
+{"ip": "8.141.120.123", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1913}
+{"ip": "8.148.7.84", "port": "8088", "n_models": 6, "verdict": "showcase", "note": "HTTP 401 {\"error\": {\"message\": \"缺少或无效的 API Key：请求头加 X-API-Key: <key>（或 Authorization: Bearer <key>）", "ms": 2452}
+{"ip": "8.216.43.188", "port": "4000", "n_models": 1, "verdict": "showcase", "note": "", "ms": 549}
