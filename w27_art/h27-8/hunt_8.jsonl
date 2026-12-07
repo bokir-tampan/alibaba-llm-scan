@@ -1,0 +1,25 @@
+{"ip": "101.200.158.22", "port": "8090", "n_models": 6, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"missing_token\",\"type\":\"authentication_error\"}}", "ms": 2235}
+{"ip": "112.74.102.98", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1687}
+{"ip": "118.31.20.165", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3086}
+{"ip": "120.76.139.149", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1708}
+{"ip": "121.41.23.60", "port": "9001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3078}
+{"ip": "123.57.134.58", "port": "7000", "n_models": 12, "newapi": {"system_name": "Easy Router", "email_verification": false, "turnstile_check": false, "github_oauth": false, "linuxdo_oauth": false, "wechat_login": false, "telegram_oauth": false, "oidc_enabled": true, "discord_oauth": false, "quota_per_unit": 500000, "usd_exchange_rate": 7.3, "top_up_link": "", "announcements": [], "bonus_mention": []}, "verdict": "open_relay", "working_model": "gpt-5.5", "sample": "hi", "ms": 1402}
+{"ip": "139.196.97.51", "port": "8081", "n_models": 1, "verdict": "showcase", "note": "", "ms": 4239}
+{"ip": "39.100.235.108", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1878}
+{"ip": "39.108.217.250", "port": "8081", "n_models": 3, "verdict": "showcase", "note": "", "ms": 953}
+{"ip": "47.100.116.71", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1883}
+{"ip": "47.103.88.69", "port": "5001", "n_models": 10, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"authentication_failed\",\"message\":\"unauthorized: missing auth token\",\"par", "ms": 2463}
+{"ip": "47.108.190.240", "port": "8088", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2129}
+{"ip": "47.110.251.182", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2628}
+{"ip": "47.118.61.61", "port": "8090", "n_models": 1, "verdict": "showcase", "note": "", "ms": 3844}
+{"ip": "47.242.183.123", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1593}
+{"ip": "47.253.58.176", "port": "8088", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 741}
+{"ip": "47.77.42.135", "port": "8081", "n_models": 0, "verdict": "not_gateway", "title": ""}
+{"ip": "47.88.51.146", "port": "8088", "n_models": 1, "verdict": "showcase", "note": "", "ms": 119}
+{"ip": "47.96.30.205", "port": "5001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1953}
+{"ip": "60.205.176.232", "port": "5001", "n_models": 3, "verdict": "showcase", "note": "HTTP 500 <!doctype html> <html lang=en> <title>500 Internal Server Error</title> <h1>Internal Serve", "ms": 1792}
+{"ip": "8.134.11.219", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3681}
+{"ip": "8.135.71.227", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1638}
+{"ip": "8.140.247.213", "port": "8088", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1772}
+{"ip": "8.147.64.199", "port": "9001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1794}
+{"ip": "8.163.137.88", "port": "8081", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2153}
