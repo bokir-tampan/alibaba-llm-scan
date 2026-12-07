@@ -1,0 +1,51 @@
+name: farm25
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  farm:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9]
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: farm25
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Farm shard ${{ matrix.shard }}
+        env:
+          HUNT_HARD: "90"
+        run: |
+          python3 llm_hunt.py --file farm25/part_${{ matrix.shard }}.txt \
+            --workers 20 --timeout 25 --farm \
+            --prompt "Balas persis satu baris ini: MERAH PUTIH 12345" \
+            --output farm_${{ matrix.shard }}.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: farm25-${{ matrix.shard }}
+          path: |
+            farm_${{ matrix.shard }}.jsonl
+            llm_summary.txt
+          if-no-files-found: ignore
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          mkdir -p f25_art/farm-${{ matrix.shard }}
+          cp farm_${{ matrix.shard }}.jsonl f25_art/farm-${{ matrix.shard }}/ 2>/dev/null || true
+          cp llm_summary.txt f25_art/farm-${{ matrix.shard }}/summary.txt 2>/dev/null || true
+          git add -A f25_art || true
+          git commit -m "farm25 shard ${{ matrix.shard }}" || true
+          git pull --rebase --autostash origin farm25 || true
+          git push origin HEAD:farm25 || true
