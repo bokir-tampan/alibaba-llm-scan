@@ -1,0 +1,54 @@
+LLM gateway scan: 147 target, 147 respons
+
+farm_bonus         5
+farmable_zero      133
+register_blocked   9
+
+--- LAYAK PAKAI ---
+82.156.158.221:8080  farm_bonus  ["\u5145\u503c\u8bf4\u660e\uff1a 1. \u626b\u63cf\u4e0b\u65b9\u652f\u4ed8\u5b9d\u6536\u6b3e\u7801\u4ed8\u6b3e 2. \u4ed8\u6b3e\u540e\u8bf7\u8054\u7cfb\u7ba1\u7406\u5458\u544a\u77e5\u60a8\u7684\u7528\u6237\u540d\u548c\u5145\u503c\u91d1\u989d 3. \u7ba1\u7406\u5458\u786e\u8ba4\u5230\u8d26\u540e\u624b\u52a8\u4e3a\u60a8\u589e\u52a0\u989d\u5ea6 \u652f\u4ed8\u5b9d\u6536\u6b3e\u7801\u94fe\u63a5\uff1ahttps://smartseek.com.cn/alipay_qrcode.jpg \u5982\u6709\u7591\u95ee\u8bf7\u8054\u7cfb\u7ba1\u7406\u5458\u3002"]
+39.96.10.99:8000  farm_bonus  []
+39.106.193.18:3000  farm_bonus  []
+47.80.17.181:3000  farm_bonus  []
+101.200.131.102:3000  farm_bonus  []
+
+--- SEMUA YANG PUNYA MODEL ---
+8.138.81.191:3000 models=0 verdict=farmable_zero 
+8.149.143.126:3000 models=0 verdict=farmable_zero 
+8.138.181.85:3000 models=0 verdict=farmable_zero 
+39.96.29.163:3000 models=0 verdict=farmable_zero 
+47.94.47.110:3000 models=0 verdict=farmable_zero 
+43.111.109.118:3000 models=0 verdict=farmable_zero 
+47.118.61.40:3000 models=0 verdict=farmable_zero 
+47.117.159.155:3000 models=0 verdict=farmable_zero 
+39.108.179.244:3000 models=0 verdict=register_blocked 
+39.96.24.13:3000 models=0 verdict=farmable_zero 
+121.40.85.107:3000 models=0 verdict=farmable_zero 
+106.15.238.198:3000 models=0 verdict=farmable_zero 
+106.14.205.70:8080 models=0 verdict=farmable_zero 
+47.102.154.56:3000 models=0 verdict=farmable_zero 
+47.99.160.39:8000 models=0 verdict=farmable_zero 
+121.196.231.130:3000 models=0 verdict=farmable_zero 
+120.79.86.109:3000 models=0 verdict=farmable_zero 
+8.141.21.156:3000 models=0 verdict=farmable_zero 
+39.97.232.118:3000 models=0 verdict=register_blocked 
+47.116.32.162:3000 models=0 verdict=farmable_zero 
+8.138.89.96:3000 models=0 verdict=farmable_zero 
+39.105.8.167:3000 models=0 verdict=farmable_zero 
+47.100.217.90:8888 models=0 verdict=farmable_zero 
+8.216.61.88:3000 models=0 verdict=farmable_zero 
+47.99.182.167:3000 models=0 verdict=farmable_zero 
+118.178.233.151:3000 models=0 verdict=farmable_zero 
+139.129.36.36:3000 models=0 verdict=farmable_zero 
+123.57.30.44:3000 models=0 verdict=farmable_zero 
+39.107.108.35:3000 models=0 verdict=farmable_zero 
+47.76.244.194:3000 models=0 verdict=farmable_zero 
+118.178.133.157:3000 models=0 verdict=farmable_zero 
+121.40.195.92:3000 models=0 verdict=farmable_zero 
+123.57.52.191:3000 models=0 verdict=farmable_zero 
+8.163.73.242:3000 models=0 verdict=farmable_zero 
+182.92.21.45:3000 models=0 verdict=register_blocked 
+47.81.33.136:3000 models=0 verdict=farmable_zero 
+47.108.53.210:3000 models=0 verdict=farmable_zero 
+120.77.154.117:3000 models=0 verdict=farmable_zero 
+47.103.37.131:3000 models=0 verdict=farmable_zero 
+39.107.225.214:3000 models=0 verdict=farmable_zero 
