@@ -1,0 +1,54 @@
+LLM gateway scan: 1695 target, 1695 respons
+
+oauth_free         2
+farmable_noverify  74
+farmable_gated     8
+needs_key          1440
+not_gateway        115
+dead               5
+
+--- LAYAK PAKAI ---
+47.91.29.30:3000  oauth_free  []
+47.116.3.96:3000  oauth_free  []
+
+--- SEMUA YANG PUNYA MODEL ---
+1.116.121.12:8000 models=0 verdict=needs_key 
+1.13.158.105:8000 models=0 verdict=needs_key 
+1.14.206.82:8000 models=0 verdict=not_gateway 
+1.15.171.189:8000 models=0 verdict=not_gateway 
+101.132.143.212:8000 models=0 verdict=needs_key 
+101.133.17.16:8000 models=0 verdict=closed 
+101.200.3.86:8000 models=0 verdict=needs_key 
+101.32.114.214:8000 models=0 verdict=needs_key 
+101.34.245.176:8000 models=0 verdict=farmable_noverify 
+101.35.224.252:8000 models=0 verdict=needs_key 
+101.42.135.97:8000 models=0 verdict=needs_key 
+101.43.181.58:8000 models=0 verdict=closed 
+101.44.203.148:8000 models=0 verdict=needs_key 
+106.14.25.179:8000 models=0 verdict=needs_key 
+106.15.25.231:8000 models=0 verdict=not_gateway 
+106.52.220.145:8000 models=0 verdict=needs_key 
+106.53.205.100:8000 models=0 verdict=needs_key 
+106.54.196.146:8000 models=0 verdict=needs_key 
+106.55.10.81:8000 models=0 verdict=needs_key 
+110.40.175.154:8000 models=0 verdict=needs_key 
+110.42.254.31:8000 models=0 verdict=needs_key 
+111.229.156.159:8000 models=0 verdict=not_gateway 
+111.229.246.248:8000 models=0 verdict=needs_key 
+111.230.149.57:8000 models=0 verdict=needs_key 
+111.231.56.126:8000 models=0 verdict=needs_key 
+112.124.12.70:8000 models=0 verdict=needs_key 
+112.74.42.103:8000 models=0 verdict=needs_key 
+114.132.220.152:8000 models=0 verdict=needs_key 
+114.55.179.174:8000 models=0 verdict=needs_key 
+115.159.225.220:8000 models=0 verdict=needs_key 
+116.62.108.89:8000 models=0 verdict=needs_key 
+118.126.107.162:8000 models=0 verdict=needs_key 
+118.195.159.82:8000 models=0 verdict=needs_key 
+118.25.122.201:8000 models=0 verdict=needs_key 
+118.31.117.181:8000 models=0 verdict=needs_key 
+118.89.124.140:8000 models=0 verdict=needs_key 
+119.23.152.205:8000 models=0 verdict=needs_key 
+119.29.227.66:8000 models=0 verdict=needs_key 
+119.45.29.142:8000 models=0 verdict=needs_key 
+119.91.45.222:8000 models=0 verdict=closed 
