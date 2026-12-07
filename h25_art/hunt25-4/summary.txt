@@ -1,0 +1,55 @@
+LLM gateway scan: 1695 target, 1695 respons
+
+oauth_free         2
+farmable_noverify  74
+farmable_gated     18
+needs_key          1433
+showcase           1
+not_gateway        114
+dead               3
+
+--- LAYAK PAKAI ---
+8.141.20.18:3000  oauth_free  []
+47.114.35.1:3000  oauth_free  []
+
+--- SEMUA YANG PUNYA MODEL ---
+47.116.141.30:8000 models=1 verdict=showcase HTTP 401 {"error": {"message": "Unauthorized: invalid or mis
+1.116.217.20:8000 models=0 verdict=needs_key 
+1.13.161.173:8000 models=0 verdict=not_gateway 
+1.14.27.83:8000 models=0 verdict=needs_key 
+1.15.182.121:8000 models=0 verdict=needs_key 
+101.132.164.142:8000 models=0 verdict=closed 
+101.133.231.105:8000 models=0 verdict=needs_key 
+101.200.46.53:8000 models=0 verdict=needs_key 
+101.32.35.80:8000 models=0 verdict=needs_key 
+101.34.250.11:8000 models=0 verdict=needs_key 
+101.35.248.44:8000 models=0 verdict=not_gateway 
+101.42.182.236:8000 models=0 verdict=needs_key 
+101.43.223.180:8000 models=0 verdict=needs_key 
+106.14.10.197:8000 models=0 verdict=needs_key 
+106.14.41.226:8000 models=0 verdict=needs_key 
+106.15.48.60:8000 models=0 verdict=needs_key 
+106.52.23.148:8000 models=0 verdict=needs_key 
+106.53.21.222:8000 models=0 verdict=needs_key 
+106.54.208.171:8000 models=0 verdict=needs_key 
+106.55.190.196:8000 models=0 verdict=not_gateway 
+110.40.194.212:8000 models=0 verdict=not_gateway 
+111.119.212.208:8000 models=0 verdict=not_gateway 
+111.229.168.125:8000 models=0 verdict=needs_key 
+111.229.42.123:8000 models=0 verdict=needs_key 
+111.230.226.254:8000 models=0 verdict=needs_key 
+111.231.69.25:8000 models=0 verdict=needs_key 
+112.124.21.45:8000 models=0 verdict=needs_key 
+112.74.47.41:8000 models=0 verdict=needs_key 
+114.132.81.239:8000 models=0 verdict=needs_key 
+114.55.236.12:8000 models=0 verdict=needs_key 
+115.159.33.85:8000 models=0 verdict=needs_key 
+116.62.123.15:8000 models=0 verdict=needs_key 
+118.178.126.68:8000 models=0 verdict=needs_key 
+118.195.206.210:8000 models=0 verdict=needs_key 
+118.25.183.96:8000 models=0 verdict=needs_key 
+118.31.220.10:8000 models=0 verdict=not_gateway 
+118.89.173.99:8000 models=0 verdict=not_gateway 
+119.23.225.187:8000 models=0 verdict=needs_key 
+119.29.57.16:8000 models=0 verdict=needs_key 
+119.45.43.63:8000 models=0 verdict=needs_key 
