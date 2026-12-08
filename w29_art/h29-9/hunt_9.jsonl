@@ -1,0 +1,12 @@
+{"ip": "106.14.5.234", "port": "8788", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3112}
+{"ip": "120.76.206.145", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2871}
+{"ip": "139.196.198.169", "port": "8092", "n_models": 3, "verdict": "showcase", "note": "", "ms": 2256}
+{"ip": "39.108.178.77", "port": "8317", "n_models": 38, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"code\":503,\"message\":\"无可用账号: 当前模型 glm-5.1 暂无可用账号：账号名单排除=0，授权失效=3，账号冷却=0，模型冷却=0，额", "ms": 4981}
+{"ip": "43.108.86.192", "port": "8788", "n_models": 0, "verdict": "needs_key", "ms": 1407}
+{"ip": "47.106.176.53", "port": "8788", "n_models": 24, "verdict": "showcase", "note": "HTTP 429 {\"error\": {\"message\": \"upstream rate limit reached for this model; retry in 59s - {\\\"error", "ms": 6051}
+{"ip": "47.115.52.21", "port": "8788", "n_models": 35, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"无权访问\",\"type\":\"authentication_error\"}}", "ms": 4647}
+{"ip": "47.250.37.247", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 4476}
+{"ip": "47.89.242.132", "port": "8084", "n_models": 17, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"message\":\"No available accounts\",\"type\":\"server_error\"}} ", "ms": 420}
+{"ip": "47.97.40.207", "port": "8788", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3163}
+{"ip": "8.135.7.100", "port": "8085", "n_models": 0, "verdict": "not_gateway", "title": "Dash"}
+{"ip": "8.159.159.167", "port": "8788", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1316}
