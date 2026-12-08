@@ -1,0 +1,17 @@
+{"ip": "101.200.76.30", "port": "8005", "n_models": 1, "verdict": "open_relay", "working_model": "Qwen2.5-7B-Instruct", "sample": "MERAH PUTIH 12345", "ms": 1329}
+{"ip": "114.215.167.69", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 4597}
+{"ip": "120.24.209.158", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1756}
+{"ip": "120.79.143.38", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1747}
+{"ip": "123.57.134.58", "port": "3002", "n_models": 12, "newapi": {"system_name": "Easy Router", "email_verification": false, "turnstile_check": false, "github_oauth": false, "linuxdo_oauth": false, "wechat_login": false, "telegram_oauth": false, "oidc_enabled": true, "discord_oauth": false, "quota_per_unit": 500000, "usd_exchange_rate": 7.3, "top_up_link": "", "announcements": [], "bonus_mention": []}, "verdict": "open_relay", "working_model": "gpt-5.5", "sample": "hi", "ms": 1071}
+{"ip": "39.105.83.106", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1400}
+{"ip": "39.97.235.247", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1381}
+{"ip": "47.103.50.106", "port": "8005", "n_models": 10, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"authentication_failed\",\"message\":\"unauthorized: missing auth token\",\"par", "ms": 2132}
+{"ip": "47.111.100.139", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1750}
+{"ip": "47.119.155.65", "port": "8082", "n_models": 1, "verdict": "open_relay", "working_model": "/opt/llama/models/qwen2.5-1.5b-instruct-q4_k_m.gguf", "sample": "\"MERAH PUTIH 12345\"", "ms": 7676}
+{"ip": "47.252.36.255", "port": "8082", "n_models": 97, "verdict": "open_relay", "working_model": "gpt-4o", "sample": "MERAH PUTIH 12345", "ms": 3414}
+{"ip": "47.93.162.54", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1435}
+{"ip": "47.97.156.111", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1741}
+{"ip": "8.130.117.14", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1521}
+{"ip": "8.138.83.201", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1809}
+{"ip": "8.148.153.88", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1790}
+{"ip": "8.217.177.148", "port": "8004", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1457}
