@@ -1,0 +1,357 @@
+{"ip": "101.132.235.132", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "101.132.81.144", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "101.132.249.136", "port": 8092, "status": 401, "body": "{\"ok\":false,\"error\":\"\u65e0\u6743\u9650\uff0c\u4ec5\u8d85\u7ea7\u7ba1\u7406\u5458\u53ef\u7528\"}", "locked": true}
+{"ip": "101.133.154.160", "port": 8788, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "101.200.188.204", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "101.201.173.8", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "101.201.237.64", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "101.200.38.212", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "101.200.61.4", "port": 9091, "status": 403, "body": "HTTP not supported", "locked": true}
+{"ip": "101.200.176.144", "port": 8788, "status": 403, "body": "forbidden", "locked": true}
+{"ip": "101.201.47.172", "port": 9091, "status": 401, "body": "", "locked": true}
+{"ip": "101.201.65.64", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "101.201.110.64", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "101.37.81.252", "port": 8085, "status": 403, "body": "403 Forbidden", "locked": true}
+{"ip": "101.37.131.76", "port": 8084, "status": 401, "body": "{\"code\":401,\"message\":\"unauthorized\",\"data\":null}", "locked": true}
+{"ip": "101.37.131.76", "port": 8085, "status": 401, "body": "{\"code\":40100,\"message\":\"unauthorized\",\"data\":null}", "locked": true}
+{"ip": "101.37.202.220", "port": 8085, "status": 401, "body": "{\"timestamp\":\"2026-12-08T10:41:55.210+00:00\",\"status\":401,\"error\":\"Unauthorized\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "106.14.45.156", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "106.14.88.248", "port": 9091, "status": 401, "body": "<h1>401: Unauthorized</h1>", "locked": true}
+{"ip": "106.14.166.160", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "106.14.188.8", "port": 8085, "status": 401, "body": "{\"timestamp\":\"2026-12-08T18:43:20.218+0800\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"No message available\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "106.15.1.144", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "106.15.10.140", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "106.15.91.64", "port": 8317, "status": 403, "body": "\u8eab\u4efd\u9a8c\u8bc1\u5931\u8d25\u4e86,\u8bf7\u91cd\u65b0\u767b\u5f55", "locked": true}
+{"ip": "106.14.119.180", "port": 8085, "status": 401, "body": "", "locked": true}
+{"ip": "106.14.160.144", "port": 8317, "status": 403, "body": "{\"error\":\"unsafe_example_api_key\",\"message\":\"Proxy API endpoints are disabled because api-keys contains template values. Open /management.html?safe-mode=configure, update api-keys in Management, then retry.\"}", "locked": true}
+{"ip": "112.124.57.12", "port": 8085, "status": 403, "body": "Forbidden\n", "locked": true}
+{"ip": "112.126.82.100", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "112.124.10.40", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "112.124.55.140", "port": 8092, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "112.124.57.12", "port": 8085, "status": 403, "body": "Forbidden\n", "locked": true}
+{"ip": "112.126.70.176", "port": 8084, "status": 401, "body": "{\"error\":{\"message\":\"Missing API key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}", "locked": true}
+{"ip": "114.55.113.148", "port": 9091, "status": 401, "body": "", "locked": true}
+{"ip": "114.55.245.136", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "115.29.12.252", "port": 8084, "status": 401, "body": "{\"code\":401,\"message\":\"\u672a\u8ba4\u8bc1\u6216\u51ed\u8bc1\u5931\u6548\uff0c\u8bf7\u5148\u767b\u5f55\u7edf\u4e00\u5165\u53e3\",\"data\":null}", "locked": true}
+{"ip": "115.29.215.104", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "116.62.85.184", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "118.178.58.100", "port": 9091, "status": 401, "body": "<h1>401: Unauthorized</h1>", "locked": true}
+{"ip": "118.178.240.28", "port": 8085, "status": 401, "body": "{\"code\":\"401\",\"message\":\"\u8bf7\u6c42\u6ca1\u6709token\u6216token\u4e0d\u5408\u6cd5\uff0c\u8bf7\u91cd\u65b0\u767b\u5f55\uff01\",\"success\":0}", "locked": true}
+{"ip": "118.178.184.8", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "118.190.199.192", "port": 8084, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script id='redirect' data-redirect-url='/login?from=%2Fv1%2Fmodels' src='/static/ac6e6859/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                             ", "locked": true}
+{"ip": "118.31.56.188", "port": 8084, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "118.31.56.188", "port": 8085, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "119.23.38.16", "port": 8092, "status": 401, "body": "{\"msg\":\"\u65e0\u6743\u9650\u8bbf\u95ee\uff01\",\"path\":\"/v1/models\",\"code\":401,\"success\":false,\"error\":\"Full authentication is required to access this resource\",\"url\":\"/login\"}\r\n", "locked": true}
+{"ip": "119.23.66.28", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "119.23.67.196", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "120.24.229.108", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "120.26.152.188", "port": 8092, "status": 401, "body": "<html>\r\n<head><title>401 Authorization Required</title></head>\r\n<body>\r\n<center><h1>401 Authorization Required</h1></center>\r\n<hr><center>nginx/1.31.9</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "120.26.179.156", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "120.27.115.104", "port": 8085, "status": 401, "body": "{\"timestamp\":\"2026-12-08 19:03:31\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"\u6743\u9650\u4e0d\u8db3\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "120.27.243.96", "port": 8085, "status": 401, "body": "{\"code\":401,\"message\":\"\u672a\u6388\u6743\u8bbf\u95ee\uff0c\u8bf7\u5148\u767b\u5f55\"}", "locked": true}
+{"ip": "120.24.117.64", "port": 8788, "status": 401, "body": "{\"error\": \"\u8bf7\u5148\u4f7f\u7528\u767b\u5f55\u5bc6\u94a5\u767b\u5f55\"}", "locked": true}
+{"ip": "120.26.21.228", "port": 8085, "status": 401, "body": "{\"detail\":\"\u672a\u6388\u6743\uff1a\u8bf7\u5e26 X-Console-Token \u6216 Authorization: Bearer\"}", "locked": true}
+{"ip": "120.26.114.180", "port": 8085, "status": 401, "body": "", "locked": true}
+{"ip": "120.27.114.124", "port": 8085, "status": 401, "body": "{\"msg\":\"\u672a\u767b\u5f55!\",\"code\":401}", "locked": true}
+{"ip": "120.27.243.96", "port": 8085, "status": 401, "body": "{\"code\":401,\"message\":\"\u672a\u6388\u6743\u8bbf\u95ee\uff0c\u8bf7\u5148\u767b\u5f55\"}", "locked": true}
+{"ip": "120.27.115.104", "port": 8085, "status": 401, "body": "{\"timestamp\":\"2026-12-08 19:07:03\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"\u6743\u9650\u4e0d\u8db3\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "120.55.53.12", "port": 8085, "status": 401, "body": "{\"code\":401,\"msg\":\"\u7f3a\u5c11\u6216\u683c\u5f0f\u9519\u8bef\u7684 Token\"}", "locked": true}
+{"ip": "120.55.113.72", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "120.77.92.140", "port": 9091, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.19.6</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "120.77.148.104", "port": 9091, "status": 403, "body": "", "locked": true}
+{"ip": "120.76.52.208", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "120.77.9.120", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "120.77.156.108", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "120.77.78.180", "port": 8092, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "120.77.78.180", "port": 9091, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "120.77.218.40", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "120.79.18.0", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "120.79.32.216", "port": 8084, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script>window.location.replace('/login?from=%2Fv1%2Fmodels');</script></head><body style='background-color:white; color:white;'>\n\n\nAuthentication required\n<!--\nYou are authenticated as: anonymous\nGroups that you are in:\n  \nPermission you need to have (but didn't): hudson.model.Hudson.Read\n ... which is implied by: hudson.security.Permission.GenericRead\n ... which is implied by: hudson.model.Hudson.Administer\n-->\n", "locked": true}
+{"ip": "120.79.89.224", "port": 9091, "status": 401, "body": "{\"code\":\"401\",\"description\":\"Full authentication is required to access this resource\",\"msg\":\"\u5bf9\u4e0d\u8d77\uff0c\u8ba4\u8bc1\u5931\u8d25\"}", "locked": true}
+{"ip": "121.196.226.244", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "121.196.226.244", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "121.199.32.100", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "121.42.162.248", "port": 8788, "status": 401, "body": "", "locked": true}
+{"ip": "121.40.151.32", "port": 8084, "status": 401, "body": "<?xml version=\"1.0\" encoding=\"iso-8859-1\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\n         \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n <head>\n  <title>401 Unauthorized</title>\n </head>\n <body>\n  <h1>401 Unauthorized</h1>\n </body>\n</html>\n", "locked": true}
+{"ip": "121.41.60.232", "port": 8092, "status": 401, "body": "{\"timestamp\":\"2026-12-08 19:19:09\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"Full authentication is required to access this resource\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "121.41.218.64", "port": 9091, "status": 403, "body": "{\"timestamp\":\"2026-12-08 19:19:26\",\"status\":403,\"error\":\"Forbidden\",\"message\":\"Access Denied\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "121.41.226.16", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "121.43.118.212", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "121.43.148.32", "port": 8092, "status": 401, "body": "{\"timestamp\":\"2026-12-08 19:20:16\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"Full authentication is required to access this resource\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "121.43.183.212", "port": 8085, "status": 401, "body": "{\"code\":401,\"message\":\"\u62b1\u6b49\uff0c\u60a8\u8fd8\u672a\u767b\u5f55\"}", "locked": true}
+{"ip": "123.57.102.212", "port": 9091, "status": 401, "body": "{\"code\":401,\"msg\":\"\u672a\u63d0\u4f9b\u6b63\u786e\u7684\u4e3b\u63a7\u63a5\u53e3\u4ee4\u724c\"}", "locked": true}
+{"ip": "123.57.172.20", "port": 8084, "status": 401, "body": "{\"code\":401,\"msg\":\"\u8bf7\u767b\u5f55\u540e\u91cd\u65b0\u8bf7\u6c42\"}", "locked": true}
+{"ip": "139.196.103.140", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "139.196.210.168", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "139.224.135.212", "port": 9091, "status": 401, "body": "{\"code\":\"UNAUTHORIZED\",\"message\":\"Token\u4e3a\u7a7a!\",\"retryable\":false}", "locked": true}
+{"ip": "139.224.255.52", "port": 9091, "status": 401, "body": "{\"code\":\"API_KEY_REQUIRED\",\"message\":\"API key is required in Authorization header (Bearer scheme), x-api-key header, or x-goog-api-key header\"}", "locked": true}
+{"ip": "147.139.183.240", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "149.129.102.120", "port": 9091, "status": 403, "body": "<h1>403: Forbidden</h1><p>Unauthorized IP Address.</p><p>Either disable the IP address whitelist or add your address to it.</p><p>If you're editing settings.json, see the 'rpc-whitelist' and 'rpc-whitelist-enabled' entries.</p><p>If you're still using ACLs, use a whitelist instead. See the transmission-daemon manpage for details.</p>", "locked": true}
+{"ip": "182.92.31.180", "port": 8085, "status": 401, "body": "{\"code\":401,\"msg\":\"missing session_key in cookie\"}", "locked": true}
+{"ip": "182.92.67.4", "port": 8084, "status": 401, "body": "{\"timestamp\":\"2026-12-08T11:13:56.317+00:00\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "182.92.178.88", "port": 9091, "status": 403, "body": "HTTP not supported", "locked": true}
+{"ip": "198.11.176.236", "port": 9091, "status": 401, "body": "{\"success\":true,\"message\":\"Token\u5931\u6548\uff0c\u8bf7\u91cd\u65b0\u767b\u5f55!\",\"code\":401,\"captcha\":\"\",\"result\":null,\"timestamp\":1796729577500}", "locked": true}
+{"ip": "39.101.174.132", "port": 8084, "status": 401, "body": "Must provide an API key or an Authorization bearer token", "locked": true}
+{"ip": "39.105.75.232", "port": 8317, "status": 401, "body": "{\"code\":\"API_KEY_REQUIRED\",\"message\":\"API key is required in Authorization header (Bearer scheme), x-api-key header, or x-goog-api-key header\"}", "locked": true}
+{"ip": "39.106.19.132", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "39.106.169.192", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "39.106.206.0", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "39.106.223.8", "port": 8092, "status": 401, "body": "<html>\r\n<head><title>401 Authorization Required</title></head>\r\n<body>\r\n<center><h1>401 Authorization Required</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "39.107.60.240", "port": 8788, "status": 401, "body": "{\"error\": \"valid Bearer token required\"}", "locked": true}
+{"ip": "39.107.190.240", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "39.104.59.160", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "39.105.76.152", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "39.105.190.68", "port": 8092, "status": 401, "body": "{\"message\":\"\u60a8\u8fd8\u672a\u767b\u5f55\",\"success\":false,\"code\":10002,\"data\":null}", "locked": true}
+{"ip": "39.105.216.192", "port": 9091, "status": 401, "body": "<h1>401: Unauthorized</h1>", "locked": true}
+{"ip": "39.106.151.116", "port": 8085, "status": 403, "body": "", "locked": true}
+{"ip": "39.107.81.0", "port": 8085, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script>window.location.replace('/login?from=%2Fv1%2Fmodels');</script></head><body style='background-color:white; color:white;'>\r\n\r\n\r\nAuthentication required\r\n<!--\r\n-->\r\n\r\n</body></html>                                                                                                                                                                                                                                      ", "locked": true}
+{"ip": "39.96.220.188", "port": 8788, "status": 401, "body": "{\"error\":\"\u65e0\u6548\u7684 API Key\"}", "locked": true}
+{"ip": "39.97.66.236", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "39.101.73.180", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "39.102.53.24", "port": 8084, "status": 403, "body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access /v1/models\non this server.<br />\n</p>\n<hr>\n<address>Apache/2.4.39 (Win64) OpenSSL/1.1.1b PHP/7.2.18 Server at 39.102.53.24 Port 8084</address>\n</body></html>\n", "locked": true}
+{"ip": "39.96.211.164", "port": 8085, "status": 401, "body": "{\"code\":401,\"msg\":\"\u7f3a\u5c11Authorization\u5934\",\"data\":null}", "locked": true}
+{"ip": "39.97.104.200", "port": 8092, "status": 401, "body": "", "locked": true}
+{"ip": "43.106.12.84", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "43.106.49.72", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "43.106.13.156", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "43.108.13.196", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "43.108.86.8", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "43.108.13.48", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "43.108.19.192", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "43.118.12.236", "port": 9091, "status": 401, "body": "{\"success\":false,\"error\":\"Unauthorized\",\"message\":\"Session expired. Please login again.\",\"status\":401}", "locked": true}
+{"ip": "43.98.204.68", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "43.99.60.244", "port": 8084, "status": 403, "body": "{\"timestamp\":\"2026-12-08T20:25:13.109+08:00\",\"status\":403,\"error\":\"Forbidden\",\"message\":\"\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "47.100.177.124", "port": 8085, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script>window.location.replace('/login?from=%2Fv1%2Fmodels');</script></head><body style='background-color:white; color:white;'>\n\n\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                                                                             ", "locked": true}
+{"ip": "47.101.148.12", "port": 9091, "status": 403, "body": "<h1>403: Forbidden</h1><p>Too many unsuccessful login attempts. Please restart transmission-daemon.</p>", "locked": true}
+{"ip": "47.102.151.208", "port": 8084, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.103.89.64", "port": 8085, "status": 401, "body": "{\"error\":{\"code\":\"\",\"message\":\"Invalid token (request id: 202612081227103482917678268d9d6MgekYSSQ)\",\"type\":\"new_api_error\"}}", "locked": true}
+{"ip": "47.100.32.20", "port": 8317, "status": 401, "body": "<html><head><title>Document Error: Unauthorized</title></head>\r\n<body><h2>Access Error: Unauthorized</h2>\r\n<p>Access to this document requires a User ID</p></body></html>", "locked": true}
+{"ip": "47.100.32.20", "port": 9091, "status": 401, "body": "<html><head><title>Document Error: Unauthorized</title></head>\r\n<body><h2>Access Error: Unauthorized</h2>\r\n<p>Access to this document requires a User ID</p></body></html>", "locked": true}
+{"ip": "47.100.103.224", "port": 9091, "status": 403, "body": "HTTP not supported", "locked": true}
+{"ip": "47.101.166.200", "port": 8092, "status": 401, "body": "<html>\r\n<head><title>401 Authorization Required</title></head>\r\n<body>\r\n<center><h1>401 Authorization Required</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.101.191.0", "port": 8085, "status": 403, "body": "", "locked": true}
+{"ip": "47.102.102.248", "port": 8788, "status": 401, "body": "{\"error\":{\"message\":\"Unauthorized: Invalid Proxy Token\"}}", "locked": true}
+{"ip": "47.102.154.56", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.103.11.188", "port": 9091, "status": 401, "body": "<h1>401: Unauthorized</h1>", "locked": true}
+{"ip": "47.103.202.172", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.104.203.60", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "47.104.3.28", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.105.98.72", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.107.180.96", "port": 8084, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.29.3</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.107.180.96", "port": 8317, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.29.3</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.107.180.96", "port": 8092, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.29.3</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.107.180.96", "port": 9091, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.29.3</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.107.72.72", "port": 9091, "status": 401, "body": "Unauthorized: Missing token", "locked": true}
+{"ip": "47.107.115.84", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.107.235.24", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.107.235.24", "port": 9091, "status": 401, "body": "Unauthorized\n", "locked": true}
+{"ip": "47.109.85.112", "port": 8085, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script id='redirect' data-redirect-url='/login?from=%2Fv1%2Fmodels' src='/static/d4765744/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                             ", "locked": true}
+{"ip": "47.109.188.84", "port": 8092, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script id='redirect' data-redirect-url='/login?from=%2Fv1%2Fmodels' src='/static/0b1aee6d/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\nYou are authenticated as: anonymous\nGroups that you are in:\n  anonymous\nPermission you need to have (but didn't): hudson.model.Hudson.Read\n ... which is implied by: hudson.security.Permission.GenericRead\n ...", "locked": true}
+{"ip": "47.108.20.36", "port": 8092, "status": 401, "body": "{\"error\": {\"message\": \"invalid account\"}}", "locked": true}
+{"ip": "47.108.80.236", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.108.82.84", "port": 9091, "status": 401, "body": "<h1>401: Unauthorized</h1>", "locked": true}
+{"ip": "47.108.114.152", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.108.227.164", "port": 8084, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script id='redirect' data-redirect-url='/login?from=%2Fv1%2Fmodels' src='/static/d1fa4e93/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                             ", "locked": true}
+{"ip": "47.109.1.108", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.109.67.232", "port": 9091, "status": 401, "body": "<h1>401: Unauthorized</h1>", "locked": true}
+{"ip": "47.109.97.92", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.109.202.172", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "47.111.113.12", "port": 8084, "status": 401, "body": "{\"code\":\"200001\",\"message\":\"\u8bbf\u95ee\u51ed\u8bc1\u5df2\u5931\u6548\uff0c\u8bf7\u91cd\u65b0\u767b\u5f55\",\"data\":null,\"timestamp\":[2026,12,8,20,35,42,454963658]}", "locked": true}
+{"ip": "47.111.117.108", "port": 8092, "status": 401, "body": "{\"errCode\": 401, \"msg\": \"UNAUTHORIZED\"}", "locked": true}
+{"ip": "47.110.49.60", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "47.111.230.168", "port": 8788, "status": 401, "body": "<html>\r\n<head><title>401 Authorization Required</title></head>\r\n<body>\r\n<center><h1>401 Authorization Required</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.112.21.56", "port": 9091, "status": 401, "body": "<h1>401: Unauthorized</h1>", "locked": true}
+{"ip": "47.112.115.252", "port": 8085, "status": 401, "body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>401 Unauthorized</title>\n</head><body>\n<h1>Unauthorized</h1>\n<p>This server could not verify that you\nare authorized to access the document\nrequested.  Either you supplied the wrong\ncredentials (e.g., bad password), or your\nbrowser doesn't understand how to supply\nthe credentials required.</p>\n</body></html>\n", "locked": true}
+{"ip": "47.112.197.140", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.113.188.68", "port": 8084, "status": 401, "body": "", "locked": true}
+{"ip": "47.112.230.100", "port": 8092, "status": 401, "body": "{\"timestamp\":1796733497645,\"status\":401,\"error\":\"Unauthorized\",\"message\":\"Full authentication is required to access this resource\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "47.113.218.16", "port": 9091, "status": 401, "body": "<html><head><title>Document Error: Unauthorized</title></head>\r\n<body><h2>Access Error: Unauthorized</h2>\r\n<p>Access to this document requires a User ID</p></body></html>", "locked": true}
+{"ip": "47.114.55.32", "port": 8092, "status": 401, "body": "{\"error\":{\"message\":\"\u8bf7\u63d0\u4f9b\u6709\u6548\u7684API Key\",\"type\":\"invalid_request_error\"}}", "locked": true}
+{"ip": "47.115.203.236", "port": 8085, "status": 401, "body": "401 Unauthorized\n", "locked": true}
+{"ip": "47.115.210.244", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.115.230.204", "port": 8085, "status": 401, "body": "{\"timestamp\":\"2026-12-08 20:40:40\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"Unauthorized\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "47.116.57.136", "port": 8788, "status": 401, "body": "<html>\r\n<head><title>401 Authorization Required</title></head>\r\n<body>\r\n<center><h1>401 Authorization Required</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.116.167.196", "port": 9091, "status": 403, "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied.</Message><Key>models</Key><BucketName>v1</BucketName><Resource>/v1/models</Resource><RequestId>18EF47BEF8217101</RequestId><HostId>758ac88e-420f-493d-911d-cd442295ed44</HostId></Error>", "locked": true}
+{"ip": "47.116.215.48", "port": 8788, "status": 401, "body": "{\"ok\":false,\"error\":\"unauthorized\"}", "locked": true}
+{"ip": "47.116.48.44", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.116.173.204", "port": 8092, "status": 401, "body": "{\"error\":\"unauthorized\",\"reason\":\"password required\"}\n", "locked": true}
+{"ip": "47.117.92.68", "port": 8788, "status": 401, "body": "{\"error\":{\"code\":\"invalid_api_key\",\"message\":\"missing or invalid API key\",\"type\":\"api_error\"}}", "locked": true}
+{"ip": "47.121.179.188", "port": 8084, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script>window.location.replace('/login?from=%2Fv1%2Fmodels');</script></head><body style='background-color:white; color:white;'>\n\n\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                                                                             ", "locked": true}
+{"ip": "47.236.169.216", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.236.193.72", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.237.101.48", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.237.252.112", "port": 9091, "status": 401, "body": "Unauthorized\n", "locked": true}
+{"ip": "47.236.93.60", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.236.120.188", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.237.100.48", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.238.71.196", "port": 9091, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.29.2</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.238.230.192", "port": 8085, "status": 401, "body": "{\"error\":\"unauthorized\"}", "locked": true}
+{"ip": "47.243.84.172", "port": 9091, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.29.2</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.242.48.92", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.245.10.76", "port": 8317, "status": 401, "body": "{\"error\":{\"message\":\"Missing API key\",\"type\":\"authentication_error\"}}", "locked": true}
+{"ip": "47.245.40.72", "port": 8084, "status": 401, "body": "token is empty", "locked": true}
+{"ip": "47.250.155.252", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.250.156.136", "port": 9091, "status": 403, "body": "<h1>403: Forbidden</h1>", "locked": true}
+{"ip": "47.251.12.100", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.251.88.204", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.251.100.72", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "47.251.182.160", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.251.15.156", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.251.117.104", "port": 8084, "status": 401, "body": "", "locked": true}
+{"ip": "47.251.124.92", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.251.165.216", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.251.174.172", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.252.42.220", "port": 8317, "status": 401, "body": "{\"code\":\"API_KEY_REQUIRED\",\"message\":\"API key is required in Authorization header (Bearer scheme), x-api-key header, or x-goog-api-key header\"}", "locked": true}
+{"ip": "47.253.9.108", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.253.85.32", "port": 8092, "status": 401, "body": "<html>\r\n<head><title>401 Authorization Required</title></head>\r\n<body>\r\n<center><h1>401 Authorization Required</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.253.196.216", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.253.94.12", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.253.94.112", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.253.196.216", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.254.25.156", "port": 9091, "status": 401, "body": "{\"code\":\"API_KEY_REQUIRED\",\"message\":\"API key is required in Authorization header (Bearer scheme), x-api-key header, or x-goog-api-key header\"}", "locked": true}
+{"ip": "47.254.44.112", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.254.73.228", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.254.83.68", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.254.93.208", "port": 9091, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script id='redirect' data-redirect-url='/login?from=%2Fv1%2Fmodels' src='/static/2b8f91d4/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                             ", "locked": true}
+{"ip": "47.254.125.116", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.254.125.116", "port": 8085, "status": 401, "body": "{\"detail\":\"\u7f3a\u5c11 Authorization: Bearer xxx\"}", "locked": true}
+{"ip": "47.254.26.92", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.254.73.228", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.254.83.68", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.254.93.208", "port": 9091, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script id='redirect' data-redirect-url='/login?from=%2Fv1%2Fmodels' src='/static/2b8f91d4/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                             ", "locked": true}
+{"ip": "47.254.125.116", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.254.125.116", "port": 8085, "status": 401, "body": "{\"detail\":\"\u7f3a\u5c11 Authorization: Bearer xxx\"}", "locked": true}
+{"ip": "47.52.252.160", "port": 9091, "status": 403, "body": "<h1>403: Forbidden</h1><p>Unauthorized IP Address.</p><p>Either disable the IP address whitelist or add your address to it.</p><p>If you're editing settings.json, see the 'rpc-whitelist' and 'rpc-whitelist-enabled' entries.</p><p>If you're still using ACLs, use a whitelist instead. See the transmission-daemon manpage for details.</p>", "locked": true}
+{"ip": "47.74.11.228", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.74.25.80", "port": 8317, "status": 401, "body": "{\"error\":{\"message\":\"Missing API key\",\"type\":\"authentication_error\"}}", "locked": true}
+{"ip": "47.76.37.196", "port": 8084, "status": 401, "body": "{\"code\":401,\"error\":\"Unauthorized\"}", "locked": true}
+{"ip": "47.76.90.72", "port": 8788, "status": 401, "body": "", "locked": true}
+{"ip": "47.76.151.156", "port": 20128, "status": 401, "body": "{\"error\":{\"code\":\"AUTH_002\",\"message\":\"Authentication required\",\"correlation_id\":\"d6fbca36-e65f-4a9f-ba01-e8c4f12105ed\"}}", "locked": true}
+{"ip": "47.77.179.228", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.77.187.20", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.77.216.136", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.77.219.88", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.77.207.48", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.77.207.48", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "47.77.221.64", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.79.227.252", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.79.35.152", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.80.1.16", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.82.244.236", "port": 8085, "status": 401, "body": "{\"code\":401,\"msg\":\"\u672a\u6388\u6743\u8bbf\u95ee\uff0c\u8bf7\u63d0\u4f9b\u6709\u6548\u7684 Authorization\",\"data\":{}}", "locked": true}
+{"ip": "47.82.179.208", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.82.244.236", "port": 8085, "status": 401, "body": "{\"code\":401,\"msg\":\"\u672a\u6388\u6743\u8bbf\u95ee\uff0c\u8bf7\u63d0\u4f9b\u6709\u6548\u7684 Authorization\",\"data\":{}}", "locked": true}
+{"ip": "47.82.72.88", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.83.26.184", "port": 9091, "status": 403, "body": "<h1>403: Forbidden</h1>", "locked": true}
+{"ip": "47.83.181.224", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.84.96.240", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "47.84.101.180", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.84.102.84", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "47.84.110.100", "port": 9091, "status": 401, "body": "{\"success\":false,\"error\":\"Unauthorized\",\"message\":\"Session expired. Please login again.\",\"status\":401}", "locked": true}
+{"ip": "47.84.179.36", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.84.183.52", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "47.85.202.60", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.88.79.0", "port": 8317, "status": 401, "body": "{\"code\":\"API_KEY_REQUIRED\",\"message\":\"API key is required in Authorization header (Bearer scheme), x-api-key header, or x-goog-api-key header\"}", "locked": true}
+{"ip": "47.88.89.136", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.89.155.184", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.89.232.132", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.89.242.132", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.89.232.132", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.89.242.132", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.90.165.60", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "47.90.200.200", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.90.215.88", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.92.170.136", "port": 8085, "status": 401, "body": "{\"timestamp\":\"2026-12-08 21:23:58\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"Unauthorized\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "47.93.91.4", "port": 20128, "status": 401, "body": "{\"error\":{\"code\":\"AUTH_002\",\"message\":\"Authentication required\",\"correlation_id\":\"f06b9018-f4d1-429a-8245-91f15b9adb31\"}}", "locked": true}
+{"ip": "47.94.10.244", "port": 9091, "status": 403, "body": "HTTP not supported", "locked": true}
+{"ip": "47.94.222.72", "port": 8788, "status": 401, "body": "{\"ok\":false,\"error\":\"unauthorized\"}", "locked": true}
+{"ip": "47.95.198.0", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.95.240.68", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.92.32.100", "port": 8085, "status": 401, "body": "{\n  \"timestamp\" : \"2026-12-08 21:25:36\",\n  \"status\" : 401,\n  \"error\" : \"Unauthorized\",\n  \"message\" : \"Unauthorized\",\n  \"path\" : \"/v1/models\"\n}", "locked": true}
+{"ip": "47.92.152.80", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "47.94.80.140", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.94.122.168", "port": 8317, "status": 401, "body": "{\"error\": {\"message\": \"Unauthorized\", \"type\": \"invalid_request_error\"}}", "locked": true}
+{"ip": "47.94.255.120", "port": 9091, "status": 403, "body": "HTTP not supported", "locked": true}
+{"ip": "47.95.17.212", "port": 9091, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script id='redirect' data-redirect-url='/login?from=%2Fv1%2Fmodels' src='/static/959451e5/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                             ", "locked": true}
+{"ip": "47.95.193.156", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "47.96.25.48", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "47.96.174.184", "port": 8788, "status": 401, "body": "<!doctype html><meta charset=utf-8><body style='font:14px sans-serif;padding:40px'>\u9700\u8981 token\uff1a\u5728\u7f51\u5740\u540e\u52a0 <code>?token=\u4f60\u7684\u540e\u53f0\u53e3\u4ee4</code></body>", "locked": true}
+{"ip": "47.97.61.196", "port": 8084, "status": 403, "body": "{\"timestamp\":\"2026-12-08T13:28:00.668+00:00\",\"status\":403,\"error\":\"Forbidden\",\"message\":\"Access Denied\",\"path\":\"/v1/models\"}", "locked": true}
+{"ip": "47.98.113.208", "port": 8084, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.99.236.24", "port": 8084, "status": 401, "body": "", "locked": true}
+{"ip": "47.97.69.124", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "47.98.113.208", "port": 8084, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "47.99.236.24", "port": 8084, "status": 401, "body": "", "locked": true}
+{"ip": "59.110.174.172", "port": 8085, "status": 401, "body": "{\"code\":401,\"msg\":\"\u672a\u6388\u6743\uff0c\u8bf7\u5148\u767b\u5f55\"}", "locked": true}
+{"ip": "60.205.127.216", "port": 8084, "status": 401, "body": "{\"error\":{\"message\":\"Incorrect API key provided. You can find your API key at https://platform.openai.com/account/api-keys.\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_api_key\"}}", "locked": true}
+{"ip": "60.205.165.252", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "60.205.167.40", "port": 9091, "status": 403, "body": "HTTP not supported", "locked": true}
+{"ip": "8.130.64.244", "port": 8788, "status": 403, "body": "", "locked": true}
+{"ip": "8.130.155.168", "port": 8084, "status": 401, "body": "{\"status\":401,\"timestamp\":1796736915050,\"message\":\"\u767b\u5f55\u72b6\u6001\u5df2\u8fc7\u671f\uff0c\u8bf7\u91cd\u65b0\u767b\u5f55\"}", "locked": true}
+{"ip": "8.130.89.132", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "8.130.100.116", "port": 9091, "status": 401, "body": "<html><head><title>Document Error: Unauthorized</title></head>\r\n<body><h2>Access Error: Unauthorized</h2>\r\n<p>Access to this document requires a User ID</p></body></html>", "locked": true}
+{"ip": "8.130.169.172", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "8.134.89.128", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.134.208.144", "port": 8084, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.30.4</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "8.134.14.152", "port": 8788, "status": 401, "body": "\u9700\u8981\u767b\u5f55", "locked": true}
+{"ip": "8.134.51.100", "port": 9091, "status": 401, "body": "<h1>401: Unauthorized</h1>", "locked": true}
+{"ip": "8.134.75.36", "port": 8085, "status": 401, "body": "{\"success\":false,\"message\":\"\u8bf7\u5148\u767b\u5f55\",\"code\":401,\"result\":null,\"timestamp\":1796737163839}", "locked": true}
+{"ip": "8.134.163.88", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.134.173.128", "port": 9091, "status": 401, "body": "Unauthorized\n", "locked": true}
+{"ip": "8.135.41.48", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.135.52.52", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "8.135.59.244", "port": 8788, "status": 401, "body": "{\"code\":-1,\"msg\":\"unauthorized\"}", "locked": true}
+{"ip": "8.137.8.192", "port": 8788, "status": 401, "body": "\u9700\u8981\u767b\u5f55", "locked": true}
+{"ip": "8.137.59.116", "port": 8092, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script id='redirect' data-redirect-url='/login?from=%2Fv1%2Fmodels' src='/static/0b1aee6d/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\nYou are authenticated as: anonymous\nGroups that you are in:\n  anonymous\nPermission you need to have (but didn't): hudson.model.Hudson.Read\n ... which is implied by: hudson.security.Permission.GenericRead\n ...", "locked": true}
+{"ip": "8.137.104.96", "port": 8085, "status": 401, "body": "{\"code\":401,\"message\":\"\u672a\u767b\u5f55\u6216\u767b\u5f55\u5df2\u8fc7\u671f\"}", "locked": true}
+{"ip": "8.137.109.140", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "8.137.159.40", "port": 8084, "status": 401, "body": "Access Denied.", "locked": true}
+{"ip": "8.137.169.100", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"unauthorized\"}}", "locked": true}
+{"ip": "8.137.200.84", "port": 8085, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script id='redirect' data-redirect-url='/login?from=%2Fv1%2Fmodels' src='/static/7d78f1b3/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                             ", "locked": true}
+{"ip": "8.138.85.200", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.138.154.176", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.138.253.232", "port": 8788, "status": 401, "body": "{\"error\":{\"message\":\"\u672a\u63d0\u4f9b\u4ee4\u724c (request id: 2026120821430390257056705294967)\",\"type\":\"one_api_error\"}}", "locked": true}
+{"ip": "8.138.17.212", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.138.46.148", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.140.156.28", "port": 8085, "status": 403, "body": "403 Forbidden", "locked": true}
+{"ip": "8.140.230.4", "port": 8788, "status": 401, "body": "{\"detail\":\"unauthorized\"}", "locked": true}
+{"ip": "8.140.242.192", "port": 9091, "status": 403, "body": "<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2Fv1%2Fmodels'/><script id='redirect' data-redirect-url='/login?from=%2Fv1%2Fmodels' src='/static/1d2ade0e/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                             ", "locked": true}
+{"ip": "8.142.163.12", "port": 8085, "status": 401, "body": "", "locked": true}
+{"ip": "8.145.52.0", "port": 8092, "status": 401, "body": "{\"error\":{\"code\":401,\"message\":\"\u7f3a\u5c11 API Key\",\"type\":\"invalid_request_error\"}}", "locked": true}
+{"ip": "8.147.131.84", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.145.51.12", "port": 20128, "status": 401, "body": "{\"error\":{\"message\":\"Authentication required\",\"type\":\"invalid_api_key\",\"code\":\"invalid_api_key\"}}", "locked": true}
+{"ip": "8.147.70.32", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.148.4.168", "port": 8084, "status": 403, "body": "", "locked": true}
+{"ip": "8.148.225.68", "port": 8788, "status": 401, "body": "{\"error\":{\"message\":\"\u7f3a\u5c11 API Key\u3002\u8bf7\u5728\u8bf7\u6c42\u5934\u52a0 Authorization: Bearer <\u4f60\u7684 Key>\uff08\u5728\u8bbe\u7f6e\u754c\u9762\u7684\u300cAPI \u5bc6\u94a5\u300d\u9875\u521b\u5efa\uff09\u3002\",\"type\":\"invalid_request_error\",\"code\":\"MISSING_KEY\"}}", "locked": true}
+{"ip": "8.148.245.128", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "8.148.225.68", "port": 8788, "status": 401, "body": "{\"error\":{\"message\":\"\u7f3a\u5c11 API Key\u3002\u8bf7\u5728\u8bf7\u6c42\u5934\u52a0 Authorization: Bearer <\u4f60\u7684 Key>\uff08\u5728\u8bbe\u7f6e\u754c\u9762\u7684\u300cAPI \u5bc6\u94a5\u300d\u9875\u521b\u5efa\uff09\u3002\",\"type\":\"invalid_request_error\",\"code\":\"MISSING_KEY\"}}", "locked": true}
+{"ip": "8.148.245.128", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "8.148.81.212", "port": 9091, "status": 401, "body": "<h1>401: Unauthorized</h1>", "locked": true}
+{"ip": "8.152.157.60", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.154.33.32", "port": 8085, "status": 403, "body": "<p>lack of request parameter</p>", "locked": true}
+{"ip": "8.154.43.252", "port": 8092, "status": 403, "body": "<html><meta charset=\"utf-8\" /><title></title><div></div></html>\n<script> window.location.href =\"/v1/models\"; </script>\n", "locked": true}
+{"ip": "8.155.27.236", "port": 9091, "status": 401, "body": "{\"code\":\"API_KEY_REQUIRED\",\"message\":\"API key is required in Authorization header (Bearer scheme), x-api-key header, or x-goog-api-key header\"}", "locked": true}
+{"ip": "8.156.39.148", "port": 8092, "status": 401, "body": "{\"error\":{\"message\":\"\u8bf7\u63d0\u4f9b\u6709\u6548\u7684API Key\",\"type\":\"invalid_request_error\"}}", "locked": true}
+{"ip": "8.159.158.56", "port": 8092, "status": 403, "body": "{\"code\":403,\"msg\":\"\u65e0\u6cd5\u8bc6\u522b\u79df\u6237\u8eab\u4efd\uff0c\u8bbf\u95ee\u88ab\u62d2\u7edd\"}", "locked": true}
+{"ip": "8.162.6.48", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.163.100.148", "port": 9091, "status": 401, "body": "Unauthorized", "locked": true}
+{"ip": "8.163.70.152", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.163.108.104", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "8.163.110.192", "port": 9091, "status": 401, "body": "<h1>401: Unauthorized</h1>", "locked": true}
+{"ip": "8.163.110.192", "port": 8788, "status": 403, "body": "{\"type\":\"error\",\"error\":{\"type\":\"permission_error\",\"message\":\"Untrusted gateway host\"}}", "locked": true}
+{"ip": "8.208.117.172", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.208.13.52", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.209.66.96", "port": 8092, "status": 401, "body": "{\"status\":401,\"msg\":\"Failed to authenticate token.\",\"token\":-1}", "locked": true}
+{"ip": "8.212.44.140", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.213.137.4", "port": 8788, "status": 401, "body": "{\"error\":{\"code\":\"invalid_api_key\",\"message\":\"missing or invalid API key\",\"type\":\"api_error\"}}", "locked": true}
+{"ip": "8.215.87.184", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.215.95.176", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "8.215.26.204", "port": 8084, "status": 401, "body": "", "locked": true}
+{"ip": "8.215.207.148", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "8.217.195.44", "port": 9091, "status": 403, "body": "<h1>403: Forbidden</h1>", "locked": true}
+{"ip": "8.218.175.92", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.218.175.92", "port": 20128, "status": 401, "body": "{\"error\":\"API key required for remote API access\"}", "locked": true}
+{"ip": "8.219.106.44", "port": 8092, "status": 403, "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n", "locked": true}
+{"ip": "8.220.196.168", "port": 8317, "status": 401, "body": "{\"error\":\"Missing API key\"}", "locked": true}
+{"ip": "8.220.206.28", "port": 8788, "status": 401, "body": "{\"error\": {\"message\": \"invalid api key - send it as 'Authorization: Bearer <key>' or '?key=<key>'; copy the value from the panel's \u8bbe\u7f6e page\", \"type\": \"invalid_request_error\", \"code\": 401}}", "locked": true}
+{"ip": "8.220.216.44", "port": 8788, "status": 401, "body": "token \u4e0d\u5bf9\n", "locked": true}
+{"ip": "8.222.227.32", "port": 8788, "status": 401, "body": "{\"error\":\"\u8bf7\u5148\u767b\u5f55\u8fd0\u8425\u8d26\u53f7\"}", "locked": true}
