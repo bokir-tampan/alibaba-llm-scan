@@ -1,0 +1,12 @@
+{"ip": "101.201.148.159", "port": "8317", "n_models": 0, "verdict": "not_gateway", "title": ""}
+{"ip": "120.26.137.148", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1759}
+{"ip": "121.43.127.159", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1701}
+{"ip": "39.105.176.126", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1772}
+{"ip": "39.99.56.151", "port": "20128", "n_models": 115, "verdict": "needs_credit", "note": "HTTP 400 {\"error\":{\"message\":\"Request requires approximately 19 tokens, but every auto-strategy can", "ms": 4851}
+{"ip": "47.102.109.38", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1648}
+{"ip": "47.113.227.176", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3951}
+{"ip": "47.236.0.97", "port": "20128", "n_models": 44, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"[codex/gpt-5.2] [401]: {\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Could no", "ms": 11298}
+{"ip": "47.254.37.99", "port": "8788", "n_models": 15, "verdict": "open_relay", "working_model": "kimi-k2", "sample": "这是来自 mock 上游的假回复，用于测试 new-api 全链路计费与日志。", "ms": 192}
+{"ip": "47.96.74.193", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1734}
+{"ip": "8.130.120.45", "port": "8317", "n_models": 12, "verdict": "showcase", "note": "HTTP 0 timed out", "ms": 76339}
+{"ip": "8.146.225.89", "port": "8092", "n_models": 2, "verdict": "open_relay", "working_model": "Qwen/Qwen3.5-9B", "sample": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input text: \"Balas persis satu baris ini: ME", "ms": 1659}
