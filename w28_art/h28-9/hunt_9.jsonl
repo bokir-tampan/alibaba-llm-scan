@@ -1,0 +1,16 @@
+{"ip": "112.124.56.88", "port": "4001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1706}
+{"ip": "116.62.43.3", "port": "8091", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1754}
+{"ip": "120.26.93.48", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1754}
+{"ip": "121.41.99.208", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1795}
+{"ip": "182.92.73.133", "port": "8005", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1474}
+{"ip": "39.96.23.116", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1502}
+{"ip": "47.101.172.94", "port": "8005", "n_models": 5, "verdict": "open_relay", "working_model": "gpt-4o", "sample": "Hello! How can I help you today?", "ms": 1361}
+{"ip": "47.107.136.253", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1753}
+{"ip": "47.115.210.145", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1778}
+{"ip": "47.121.190.252", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2106}
+{"ip": "47.89.242.132", "port": "8082", "n_models": 17, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"message\":\"No available accounts\",\"type\":\"server_error\"}} ", "ms": 273}
+{"ip": "47.96.65.184", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1726}
+{"ip": "59.110.234.105", "port": "4001", "n_models": 3, "verdict": "showcase", "note": "HTTP 404 {\"detail\":\"Not Found\"}", "ms": 1752}
+{"ip": "8.136.158.64", "port": "8004", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 13390}
+{"ip": "8.145.57.111", "port": "4001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1420}
+{"ip": "8.163.125.165", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1752}
