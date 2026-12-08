@@ -1,0 +1,17 @@
+{"ip": "101.132.138.248", "port": "8004", "n_models": 1, "verdict": "showcase", "note": "", "ms": 2127}
+{"ip": "112.126.29.164", "port": "4001", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1953}
+{"ip": "116.62.5.2", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3838}
+{"ip": "120.55.54.168", "port": "3002", "n_models": 5, "verdict": "showcase", "note": "HTTP 404 {\"detail\":\"Not Found\"}", "ms": 2417}
+{"ip": "121.41.99.208", "port": "8091", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2702}
+{"ip": "39.102.213.210", "port": "3002", "n_models": 16, "verdict": "open_relay", "working_model": "o1", "sample": "这是一个模拟响应。你发送的消息是测试数据。", "ms": 1607}
+{"ip": "39.96.23.116", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1924}
+{"ip": "47.101.172.94", "port": "8082", "n_models": 5, "verdict": "open_relay", "working_model": "gpt-4o", "sample": "Hello! How can I help you today?", "ms": 2096}
+{"ip": "47.109.129.189", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2104}
+{"ip": "47.116.124.102", "port": "8082", "n_models": 3, "verdict": "showcase", "note": "content is error text: {\n  \"status\": \"error\",\n  \"message\": \"需要提供userId进行晋升评估\",\n  \"usage\": \"请使用格式: {\\\"us", "ms": 2790}
+{"ip": "47.236.118.152", "port": "8083", "n_models": 2, "verdict": "showcase", "note": "", "ms": 998}
+{"ip": "47.89.242.132", "port": "8083", "n_models": 17, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"message\":\"No available accounts\",\"type\":\"server_error\"}} ", "ms": 250}
+{"ip": "47.96.74.193", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1892}
+{"ip": "59.110.53.155", "port": "8083", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1271}
+{"ip": "8.136.158.64", "port": "8005", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 4513}
+{"ip": "8.147.106.19", "port": "8091", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1112}
+{"ip": "8.166.140.252", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3908}
