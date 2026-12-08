@@ -1,0 +1,13 @@
+{"ip": "101.132.192.33", "port": "9091", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2258}
+{"ip": "112.126.99.225", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2395}
+{"ip": "121.40.108.215", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2317}
+{"ip": "139.224.217.45", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2218}
+{"ip": "39.96.10.242", "port": "8788", "n_models": 3, "verdict": "showcase", "note": "HTTP 401 {\"error\": {\"message\": \"invalid relay token\"}}", "ms": 2897}
+{"ip": "47.100.252.172", "port": "9091", "n_models": 0, "verdict": "not_gateway", "title": "Swagger UI"}
+{"ip": "47.107.136.253", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3174}
+{"ip": "47.117.26.158", "port": "8788", "n_models": 31, "verdict": "open_relay", "working_model": "step-5", "sample": "MERAH PUTIH 12345", "ms": 2749}
+{"ip": "47.251.28.174", "port": "20128", "n_models": 115, "verdict": "needs_credit", "note": "HTTP 400 {\"error\":{\"message\":\"Request requires approximately 19 tokens, but every auto-strategy can", "ms": 3642}
+{"ip": "47.92.29.153", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2398}
+{"ip": "47.99.161.16", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2299}
+{"ip": "8.136.42.162", "port": "8085", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2224}
+{"ip": "8.218.127.230", "port": "8092", "n_models": 17, "verdict": "showcase", "note": "HTTP 401 {\"message\":\"Missing authentication (x-api-key, x-goog-api-key, Authorization header, or ke", "ms": 2252}
