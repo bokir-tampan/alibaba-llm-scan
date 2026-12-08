@@ -1,0 +1,12 @@
+{"ip": "101.200.141.86", "port": "8788", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2099}
+{"ip": "120.24.224.46", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2116}
+{"ip": "121.41.99.208", "port": "8085", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2166}
+{"ip": "182.92.214.12", "port": "20128", "n_models": 5, "verdict": "showcase", "note": "", "ms": 1297}
+{"ip": "39.97.232.73", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2154}
+{"ip": "47.101.172.94", "port": "9091", "n_models": 5, "verdict": "open_relay", "working_model": "gpt-4o", "sample": "Hello! How can I help you today?", "ms": 1609}
+{"ip": "47.112.193.150", "port": "8788", "n_models": 36, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"API Key 不正确：请在请求头携带 Authorization: Bearer <config.json 里的 apiKey>\",\"t", "ms": 5452}
+{"ip": "47.121.128.13", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 4867}
+{"ip": "47.253.158.156", "port": "8092", "n_models": 2, "verdict": "open_relay", "working_model": "Qwen/Qwen3.5-9B", "sample": "Thinking Process:\n\n1.  **Analyze the request:**\n    *   Language: Indonesian.\n    *   Content: \"Bala", "ms": 2380}
+{"ip": "47.96.38.94", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2009}
+{"ip": "8.129.13.42", "port": "20128", "n_models": 25, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"Missing API key\",\"type\":\"authentication_error\",\"code\":\"invalid_api_ke", "ms": 6367}
+{"ip": "8.141.19.234", "port": "8085", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2073}
