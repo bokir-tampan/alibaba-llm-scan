@@ -1,0 +1,16 @@
+{"ip": "112.124.46.61", "port": "8005", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1952}
+{"ip": "115.29.204.234", "port": "8091", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1923}
+{"ip": "120.26.51.207", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2004}
+{"ip": "121.41.99.208", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1996}
+{"ip": "139.224.71.27", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1920}
+{"ip": "39.108.94.43", "port": "8005", "n_models": 15, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "HTTP 0 timed out", "ms": 57817}
+{"ip": "47.101.172.94", "port": "8004", "n_models": 5, "verdict": "open_relay", "working_model": "gpt-4o", "sample": "Hello! How can I help you today?", "ms": 1507}
+{"ip": "47.106.64.169", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1906}
+{"ip": "47.113.227.176", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1958}
+{"ip": "47.121.128.13", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1935}
+{"ip": "47.89.155.17", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 679}
+{"ip": "47.96.157.106", "port": "8091", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1089}
+{"ip": "59.110.162.230", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2045}
+{"ip": "8.136.106.101", "port": "8091", "n_models": 1, "verdict": "open_relay", "working_model": "/root/.cache/modelscope/hub/models/Qwen/Qwen3-ASR-1.7B", "sample": "language None<asr_text>", "ms": 1661}
+{"ip": "8.145.48.234", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2029}
+{"ip": "8.154.19.57", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1949}
