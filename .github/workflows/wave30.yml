@@ -1,0 +1,107 @@
+name: wave30
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wave30
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: pip install -q aiohttp
+      - name: Sweep shard ${{ matrix.shard }}
+        env:
+          SHARD: ${{ matrix.shard }}
+          SHARDS: "20"
+          IP_MODE: "all"
+          PORT_RANGE: "8318,8319,9092,20131,8787,8789,8086,8089"
+          PREFIX_JSON: "alibaba_pfx.json"
+          CONC: "900"
+          TO: "1.0"
+          OUT: "w30_hits_${{ matrix.shard }}.jsonl"
+        run: python3 gen_portsweep.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: w30-${{ matrix.shard }}
+          path: |
+            w30_hits_${{ matrix.shard }}.jsonl
+            w30_hits_${{ matrix.shard }}.jsonl.locked
+          if-no-files-found: ignore
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          mkdir -p w30_art/w30-${{ matrix.shard }}
+          cp w30_hits_${{ matrix.shard }}.jsonl* w30_art/w30-${{ matrix.shard }}/ 2>/dev/null || true
+          git add -A w30_art || true
+          git commit -m "wave30 sweep ${{ matrix.shard }}" || true
+          git pull --rebase --autostash origin wave30 || true
+          git push origin HEAD:wave30 || true
+
+  hunt:
+    needs: sweep
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9]
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wave30
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: w30-*
+          merge-multiple: true
+          path: hits
+      - name: Build list
+        run: python3 build_list.py ${{ matrix.shard }} 10
+      - name: Hunt shard ${{ matrix.shard }}
+        env:
+          HUNT_HARD: "90"
+        run: |
+          python3 llm_hunt.py --file shard_${{ matrix.shard }}.txt --workers 40 --timeout 25 --prompt "Balas persis satu baris ini: MERAH PUTIH 12345" --output hunt_${{ matrix.shard }}.jsonl
+      - name: WB filter shard ${{ matrix.shard }}
+        env:
+          WB_HARD: "25"
+        run: python3 wb_filter.py --file shard_${{ matrix.shard }}.txt --workers 15 --output wb_${{ matrix.shard }}.jsonl || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: h30-${{ matrix.shard }}
+          path: |
+            hunt_${{ matrix.shard }}.jsonl
+            wb_${{ matrix.shard }}.jsonl
+            all_open.txt
+          if-no-files-found: ignore
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          mkdir -p w30_art/h30-${{ matrix.shard }}
+          cp hunt_${{ matrix.shard }}.jsonl wb_${{ matrix.shard }}.jsonl w30_art/h30-${{ matrix.shard }}/ 2>/dev/null || true
+          git add -A w30_art || true
+          git commit -m "wave30 hunt ${{ matrix.shard }}" || true
+          git pull --rebase --autostash origin wave30 || true
+          git push origin HEAD:wave30 || true
