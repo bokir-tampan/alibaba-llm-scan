@@ -1,0 +1,17 @@
+{"ip": "101.132.138.248", "port": "8005", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1055}
+{"ip": "112.126.99.225", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1876}
+{"ip": "118.31.20.165", "port": "8091", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1872}
+{"ip": "120.76.159.217", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1826}
+{"ip": "121.43.127.159", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1924}
+{"ip": "39.105.176.126", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1978}
+{"ip": "39.96.82.182", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1943}
+{"ip": "47.101.172.94", "port": "8083", "n_models": 5, "verdict": "open_relay", "working_model": "gpt-4o", "sample": "Hello! How can I help you today?", "ms": 1518}
+{"ip": "47.110.136.183", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1811}
+{"ip": "47.116.63.146", "port": "3002", "n_models": 1, "verdict": "showcase", "note": "HTTP 401 {\"error\":\"Invalid API Key\"}", "ms": 1499}
+{"ip": "47.243.205.162", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1406}
+{"ip": "47.92.150.231", "port": "3002", "n_models": 4, "verdict": "showcase", "note": "", "ms": 1061}
+{"ip": "47.96.79.122", "port": "8091", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1878}
+{"ip": "60.205.234.91", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1904}
+{"ip": "8.136.205.11", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1846}
+{"ip": "8.147.64.14", "port": "8082", "n_models": 1, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "HTTP 503 {\"error\":{\"code\":\"model_not_found\",\"message\":\"No available channel for model ds-flash unde", "ms": 1639}
+{"ip": "8.209.201.173", "port": "8082", "n_models": 10, "verdict": "showcase", "note": "HTTP 405 {\"detail\":\"Method Not Allowed\"}", "ms": 1214}
