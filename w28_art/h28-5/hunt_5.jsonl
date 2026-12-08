@@ -1,0 +1,17 @@
+{"ip": "101.201.151.67", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2004}
+{"ip": "114.55.208.21", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2315}
+{"ip": "120.26.129.223", "port": "8091", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1279}
+{"ip": "121.41.14.85", "port": "8082", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1300}
+{"ip": "139.196.108.168", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2300}
+{"ip": "39.106.150.5", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1969}
+{"ip": "47.100.175.176", "port": "8091", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1294}
+{"ip": "47.104.204.186", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2202}
+{"ip": "47.111.162.235", "port": "8005", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3342}
+{"ip": "47.119.22.52", "port": "8082", "n_models": 1, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "", "ms": 1271}
+{"ip": "47.79.124.131", "port": "8082", "n_models": 44, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"invalid API key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_k", "ms": 2579}
+{"ip": "47.94.140.96", "port": "3002", "n_models": 2, "verdict": "showcase", "note": "HTTP 403 {\"error\":\"请购买Codex授权后使用\"}", "ms": 2488}
+{"ip": "47.99.204.239", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2331}
+{"ip": "8.130.39.49", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2104}
+{"ip": "8.140.26.68", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1988}
+{"ip": "8.148.243.8", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2302}
+{"ip": "8.221.112.110", "port": "11440", "n_models": 1, "verdict": "showcase", "note": "", "ms": 34}
