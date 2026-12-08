@@ -1,0 +1,16 @@
+{"ip": "106.15.224.163", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2035}
+{"ip": "114.55.211.144", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2070}
+{"ip": "120.26.137.148", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3162}
+{"ip": "121.41.5.134", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2216}
+{"ip": "139.224.223.42", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2125}
+{"ip": "39.106.49.207", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2107}
+{"ip": "47.100.76.23", "port": "8083", "n_models": 5, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "empty choices", "ms": 52235}
+{"ip": "47.106.180.58", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2067}
+{"ip": "47.113.105.143", "port": "8083", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1210}
+{"ip": "47.120.10.249", "port": "8082", "n_models": 0, "verdict": "not_gateway", "title": "2025年第十七届气象防灾减灾宣传志愿者中国行大型科普活动"}
+{"ip": "47.79.32.130", "port": "8091", "n_models": 3, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"unauthorized\",\"type\":\"unauthorized\"}}", "ms": 1550}
+{"ip": "47.94.251.205", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2182}
+{"ip": "47.99.65.151", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3117}
+{"ip": "8.134.192.92", "port": "8091", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2078}
+{"ip": "8.141.28.199", "port": "8091", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2067}
+{"ip": "8.148.246.157", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2089}
