@@ -1,0 +1,16 @@
+{"ip": "112.124.2.125", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1844}
+{"ip": "114.55.211.144", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1919}
+{"ip": "120.26.5.62", "port": "4001", "n_models": 3, "verdict": "showcase", "note": "", "ms": 1081}
+{"ip": "121.41.99.208", "port": "8004", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1982}
+{"ip": "139.224.229.173", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1853}
+{"ip": "39.107.53.33", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1893}
+{"ip": "47.101.172.94", "port": "3002", "n_models": 5, "verdict": "open_relay", "working_model": "gpt-4o", "sample": "Hello! How can I help you today?", "ms": 1478}
+{"ip": "47.106.204.171", "port": "8091", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1817}
+{"ip": "47.113.179.2", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1884}
+{"ip": "47.120.10.249", "port": "8083", "n_models": 0, "verdict": "not_gateway", "title": "2026年第十八届气象防灾减灾宣传志愿者中国行大型科普活动"}
+{"ip": "47.88.9.138", "port": "3002", "n_models": 53, "newapi": {"system_name": "AGTCloud - Built for AI Agents", "register_enabled": true, "email_verification": true, "turnstile_check": false, "github_oauth": false, "linuxdo_oauth": false, "wechat_login": false, "telegram_oauth": false, "oidc_enabled": false, "discord_oauth": false, "quota_per_unit": 500000, "usd_exchange_rate": 7.3, "announcements": [], "bonus_mention": []}, "verdict": "farmable_gated", "note": "HTTP 401 {\"error\":{\"code\":\"\",\"message\":\"Invalid token (request id: 202612080840410232581018268d9d6b", "ms": 96}
+{"ip": "47.95.23.22", "port": "8082", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1096}
+{"ip": "59.110.116.130", "port": "3002", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1924}
+{"ip": "8.134.79.205", "port": "8082", "n_models": 2, "verdict": "showcase", "note": "HTTP 403 {\"error\":{\"message\":\"💡 您的产品为[开源版]，无法使用在线AI相关功能（本地AI编程不受任何影响）！请升级为[个人版]或[企业版]！\",\"type\":\"lic", "ms": 1688}
+{"ip": "8.141.90.41", "port": "4001", "n_models": 1, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "", "ms": 1743}
+{"ip": "8.152.196.226", "port": "8082", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1940}
