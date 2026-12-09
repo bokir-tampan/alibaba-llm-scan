@@ -1,0 +1,10 @@
+{"ip": "101.200.141.86", "port": "8787", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1951}
+{"ip": "115.29.229.6", "port": "8787", "n_models": 3, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "HTTP 401 {\"error\": {\"message\": \"bad token\"}}", "ms": 4485}
+{"ip": "120.79.18.97", "port": "8787", "n_models": 2, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"message\":\"上游模型服务暂时不可用，请稍后重试\",\"status\":503,\"type\":\"upstream_error\"}} ", "ms": 2363}
+{"ip": "149.129.212.226", "port": "8086", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2227}
+{"ip": "39.96.211.164", "port": "8089", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1891}
+{"ip": "47.109.53.26", "port": "8787", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2162}
+{"ip": "47.120.75.201", "port": "8787", "n_models": 5, "verdict": "showcase", "note": "HTTP 401 {\"error\":\"缺少 API Key\",\"code\":\"API_KEY_REQUIRED\"}", "ms": 2083}
+{"ip": "47.97.31.200", "port": "8086", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3064}
+{"ip": "8.138.56.116", "port": "8787", "n_models": 3, "verdict": "open_relay", "working_model": "claude opus 5.5", "sample": "@@@@@@@########*#####%%%%%@@@@@@@@@@@@@@@@@@@@@@\n@@@@@@#******+=-=+****####%%%%%%@@@@@@@@@@@@@@@@\n@@", "ms": 1679}
+{"ip": "8.163.72.238", "port": "8787", "n_models": 3, "verdict": "showcase", "note": "HTTP 401 {\"error\": {\"message\": \"大肥鱼（成长中）不认识这个 Key，检查 App 里填的是网关 Key 而不是 DeepSeek Key\", \"type\": \"aut", "ms": 4650}
