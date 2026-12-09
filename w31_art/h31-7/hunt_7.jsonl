@@ -1,0 +1,3 @@
+{"ip": "121.43.119.107", "port": "8780", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 5036}
+{"ip": "47.94.113.94", "port": "8094", "n_models": 37, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"message\":\"access denied for invalid api key\",\"type\":\"authentication_error\"}}", "ms": 2238}
+{"ip": "8.219.186.79", "port": "8096", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1093}
