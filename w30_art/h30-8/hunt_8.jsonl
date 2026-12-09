@@ -1,0 +1,9 @@
+{"ip": "115.29.175.52", "port": "8787", "n_models": 2, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"缺少 API Key（Authorization: Bearer 或 x-api-key）\",\"type\":\"authentication", "ms": 3143}
+{"ip": "120.55.183.24", "port": "8787", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3134}
+{"ip": "123.56.229.223", "port": "8787", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1305}
+{"ip": "39.108.38.218", "port": "8089", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2348}
+{"ip": "47.109.129.91", "port": "9092", "n_models": 2, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "HTTP 0 timed out", "ms": 48584}
+{"ip": "47.117.21.58", "port": "8787", "n_models": 0, "verdict": "not_gateway", "title": ""}
+{"ip": "47.80.28.95", "port": "8319", "n_models": 0, "verdict": "not_gateway", "title": ""}
+{"ip": "8.137.11.100", "port": "8086", "n_models": 1, "verdict": "showcase", "note": "HTTP 401 {\"detail\":\"无效的 API Key\"}", "ms": 2073}
+{"ip": "8.163.134.18", "port": "8787", "n_models": 26, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"Missing API key. Send in Authorization: Bearer <key> or x-api-key hea", "ms": 2909}
