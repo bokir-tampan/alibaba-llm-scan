@@ -1,0 +1,9 @@
+{"ip": "114.55.209.244", "port": "8787", "n_models": 1, "verdict": "showcase", "note": "HTTP 400 {\"type\":\"error\",\"error\":{\"type\":\"MissingSessionID\",\"message\":\"Request is missing x-opencod", "ms": 2680}
+{"ip": "120.27.250.176", "port": "9092", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2410}
+{"ip": "121.43.157.35", "port": "8787", "n_models": 2, "verdict": "open_relay", "working_model": "qwen3.7-plus", "sample": "MERAH PUTIH 12345", "ms": 3437}
+{"ip": "39.108.166.174", "port": "8086", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2324}
+{"ip": "47.108.177.33", "port": "8089", "n_models": 30, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "open_relay", "working_model": "qwen2.5vl:7b", "sample": "MERAHPUTI12345", "ms": 19168}
+{"ip": "47.117.189.46", "port": "8086", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2332}
+{"ip": "47.77.216.45", "port": "8787", "n_models": 2, "verdict": "showcase", "note": "HTTP 401 {\"detail\":\"bad token\"}", "ms": 625}
+{"ip": "8.136.24.73", "port": "8089", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1419}
+{"ip": "8.148.220.52", "port": "8787", "n_models": 18, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"Invalid API-key provided. For details, see: https://www.alibabacloud.", "ms": 3343}
