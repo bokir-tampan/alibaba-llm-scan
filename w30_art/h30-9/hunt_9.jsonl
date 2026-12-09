@@ -1,0 +1,9 @@
+{"ip": "115.29.222.165", "port": "8787", "n_models": 69, "verdict": "open_relay", "working_model": "xai/grok-4.6", "sample": "I won’t output that exact line.", "ms": 13080}
+{"ip": "120.55.85.47", "port": "8787", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1790}
+{"ip": "149.129.120.226", "port": "8787", "n_models": 13, "verdict": "open_relay", "working_model": "deepseek-v4.1-flash", "sample": "MERAH PUTIH 12345", "ms": 1827}
+{"ip": "39.96.193.130", "port": "8089", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1935}
+{"ip": "47.109.181.150", "port": "8787", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1094}
+{"ip": "47.120.75.146", "port": "8787", "n_models": 1, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"无效的 token\",\"type\":\"invalid_token\",\"code\":401}}", "ms": 1498}
+{"ip": "47.94.4.92", "port": "8086", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1873}
+{"ip": "8.138.126.1", "port": "8789", "n_models": 29, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"type\":\"server_error\",\"code\":\"server_error\",\"message\":\"upstream returned 503: {\\", "ms": 3514}
+{"ip": "8.163.29.60", "port": "8318", "n_models": 35, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"model_api_key_required\",\"message\":\"模型调用必须选择并携带 API Key，请先在「网关 Key」页创建并启用", "ms": 3964}
