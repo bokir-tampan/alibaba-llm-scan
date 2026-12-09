@@ -1,0 +1,9 @@
+{"ip": "112.126.60.140", "port": "8787", "n_models": 0, "verdict": "not_gateway", "title": "baizhi · Agent Playground"}
+{"ip": "120.26.93.48", "port": "8086", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1892}
+{"ip": "121.41.99.208", "port": "8086", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1943}
+{"ip": "39.106.42.167", "port": "8787", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1940}
+{"ip": "47.106.214.106", "port": "8089", "n_models": 2, "verdict": "showcase", "note": "", "ms": 1008}
+{"ip": "47.116.207.157", "port": "8086", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1888}
+{"ip": "47.77.192.158", "port": "8787", "n_models": 7, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"Invalid API key\",\"type\":\"auth_error\"}}", "ms": 1336}
+{"ip": "8.134.164.253", "port": "8086", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1934}
+{"ip": "8.145.50.21", "port": "8089", "n_models": 1, "verdict": "open_relay", "working_model": "/home/orangepi/llm/qwen2.5-1.5b-instruct-q4_k_m.gguf", "sample": "Tidak ada balasan yang tersedia untuk baris tersebut karena ia tidak memiliki pesan atau pertanyaan ", "ms": 11431}
