@@ -1,0 +1,9 @@
+{"ip": "101.37.239.195", "port": "8089", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1340}
+{"ip": "118.190.148.189", "port": "8086", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3778}
+{"ip": "121.40.159.17", "port": "8787", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2418}
+{"ip": "39.105.59.130", "port": "8089", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2342}
+{"ip": "47.100.252.172", "port": "9092", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2340}
+{"ip": "47.113.179.2", "port": "8086", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2367}
+{"ip": "47.251.168.242", "port": "8318", "n_models": 47, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"message\":\"No available accounts\",\"type\":\"server_error\"}} ", "ms": 753}
+{"ip": "8.129.96.166", "port": "8089", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2285}
+{"ip": "8.141.109.7", "port": "8787", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1518}
