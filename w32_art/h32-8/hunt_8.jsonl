@@ -1,0 +1,13 @@
+{"ip": "114.215.125.102", "port": "8090", "n_models": 9, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "HTTP 0 timed out", "ms": 79426}
+{"ip": "118.31.20.165", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3733}
+{"ip": "120.79.53.251", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 5071}
+{"ip": "123.56.234.133", "port": "8791", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1345}
+{"ip": "39.107.39.130", "port": "8090", "n_models": 0, "verdict": "not_gateway", "title": ""}
+{"ip": "47.101.172.94", "port": "8090", "n_models": 5, "verdict": "open_relay", "working_model": "gpt-4o", "sample": "Hello! How can I help you today?", "ms": 2953}
+{"ip": "47.108.20.36", "port": "8090", "n_models": 2, "verdict": "showcase", "note": "HTTP 401 {\"error\": {\"message\": \"invalid api key\", \"type\": \"invalid_request_error\"}}", "ms": 2597}
+{"ip": "47.118.61.61", "port": "8090", "n_models": 1, "verdict": "showcase", "note": "", "ms": 2452}
+{"ip": "47.239.74.16", "port": "8100", "n_models": 1, "verdict": "open_relay", "working_model": "GLM5.3", "sample": "MERAH PUTIH 12345", "ms": 3693}
+{"ip": "47.94.8.40", "port": "8100", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1259}
+{"ip": "8.130.136.101", "port": "8090", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1247}
+{"ip": "8.134.74.215", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2045}
+{"ip": "8.218.127.230", "port": "8090", "n_models": 17, "verdict": "showcase", "note": "HTTP 401 {\"message\":\"Missing authentication (x-api-key, x-goog-api-key, Authorization header, or ke", "ms": 2325}
