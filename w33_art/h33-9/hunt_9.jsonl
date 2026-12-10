@@ -1,0 +1,10 @@
+{"ip": "112.126.99.225", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1721}
+{"ip": "121.40.108.215", "port": "8085", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1978}
+{"ip": "139.224.62.113", "port": "8317", "n_models": 10, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"authentication_failed\",\"message\":\"unauthorized: missing auth token\",\"par", "ms": 2355}
+{"ip": "39.96.54.137", "port": "8317", "n_models": 38, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"code\":503,\"message\":\"无可用账号: 当前模型 glm-5.1 暂无可用账号：账号名单排除=0，授权失效=1，账号冷却=0，模型冷却=0，额", "ms": 2238}
+{"ip": "47.106.176.53", "port": "8788", "n_models": 24, "verdict": "showcase", "note": "HTTP 503 {\"error\": {\"message\": \"no usable account for realm 'cn': all are disabled, cooling down, e", "ms": 5662}
+{"ip": "47.115.52.21", "port": "8788", "n_models": 36, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"无权访问\",\"type\":\"authentication_error\"}}", "ms": 2553}
+{"ip": "47.253.140.252", "port": "8092", "n_models": 2, "verdict": "open_relay", "working_model": "Qwen/Qwen3.5-9B", "sample": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: \"Balas persis satu baris ini: MERAH P", "ms": 2357}
+{"ip": "47.95.23.22", "port": "8084", "n_models": 1, "verdict": "open_relay", "working_model": "qwen3-8b", "sample": "aldiundred-minus yürütundredASTERASTERANAmessolley窍ituditudASTERudit疖undredBoxes框ides_ROWSmuteoke Cl", "ms": 2201}
+{"ip": "60.205.234.91", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1721}
+{"ip": "8.145.48.234", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1798}
