@@ -1,0 +1,13 @@
+{"ip": "101.37.28.46", "port": "8791", "n_models": 1, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "", "ms": 1077}
+{"ip": "116.62.43.3", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1754}
+{"ip": "120.79.143.38", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1610}
+{"ip": "123.56.168.189", "port": "8090", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1054}
+{"ip": "182.92.21.61", "port": "8100", "n_models": 1, "verdict": "open_relay", "working_model": "Qwen/Qwen3-ASR-1.7B", "sample": "language None<asr_text>", "ms": 1403}
+{"ip": "47.100.76.23", "port": "8083", "n_models": 5, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "empty choices", "ms": 50558}
+{"ip": "47.105.57.168", "port": "8098", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2075}
+{"ip": "47.114.108.255", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2044}
+{"ip": "47.120.78.109", "port": "8100", "n_models": 4, "verdict": "showcase", "note": "HTTP 404 {\"detail\":\"Not Found\"}", "ms": 1380}
+{"ip": "47.92.52.15", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1824}
+{"ip": "47.99.187.140", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 4108}
+{"ip": "8.134.11.88", "port": "8090", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1276}
+{"ip": "8.141.120.172", "port": "8100", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1746}
