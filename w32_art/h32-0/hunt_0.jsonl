@@ -1,0 +1,14 @@
+{"ip": "101.132.100.170", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2198}
+{"ip": "114.215.185.96", "port": "8100", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1228}
+{"ip": "120.26.137.148", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2265}
+{"ip": "121.41.51.10", "port": "8099", "n_models": 95, "verdict": "showcase", "note": "HTTP 404 {\"detail\":\"Not Found\"}", "ms": 2724}
+{"ip": "123.57.222.86", "port": "8090", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1385}
+{"ip": "39.108.184.38", "port": "8100", "n_models": 3, "verdict": "showcase", "note": "", "ms": 1279}
+{"ip": "47.101.51.15", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2191}
+{"ip": "47.110.251.182", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2204}
+{"ip": "47.120.10.249", "port": "8083", "n_models": 0, "verdict": "not_gateway", "title": "2026年第十八届气象防灾减灾宣传志愿者中国行大型科普活动"}
+{"ip": "47.254.37.99", "port": "8791", "n_models": 15, "verdict": "open_relay", "working_model": "kimi-k2", "sample": "这是来自 mock 上游的假回复，用于测试 new-api 全链路计费与日志。", "ms": 473}
+{"ip": "47.97.156.111", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2225}
+{"ip": "8.130.39.49", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2496}
+{"ip": "8.136.42.162", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2213}
+{"ip": "8.219.96.245", "port": "8100", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2016}
