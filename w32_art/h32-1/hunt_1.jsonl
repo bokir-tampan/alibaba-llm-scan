@@ -1,0 +1,13 @@
+{"ip": "101.200.138.73", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2242}
+{"ip": "114.55.141.126", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2777}
+{"ip": "120.26.51.207", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 5499}
+{"ip": "121.41.99.208", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2862}
+{"ip": "139.196.154.65", "port": "8791", "n_models": 1, "verdict": "showcase", "note": "", "ms": 2174}
+{"ip": "39.108.62.253", "port": "8099", "n_models": 10, "verdict": "showcase", "note": "empty choices", "ms": 33469}
+{"ip": "47.102.124.67", "port": "8090", "n_models": 3, "verdict": "showcase", "note": "HTTP 404 {\"detail\":\"Not Found\"}", "ms": 5614}
+{"ip": "47.112.161.32", "port": "8100", "n_models": 21, "verdict": "open_relay", "working_model": "mistral", "sample": "This is a mock response from VidaiMock. Model: openai", "ms": 1827}
+{"ip": "47.120.25.66", "port": "8790", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2393}
+{"ip": "47.76.116.182", "port": "8100", "n_models": 15, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":null,\"message\":\"Missing bearer or basic authentication in header\",\"param\"", "ms": 2387}
+{"ip": "47.97.251.204", "port": "8090", "n_models": 12, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "HTTP 401 {\"error\":{\"message\":\"unauthorized\",\"type\":\"api_error\",\"param\":null,\"code\":null}} ", "ms": 7506}
+{"ip": "8.130.83.102", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2329}
+{"ip": "8.138.134.83", "port": "8090", "n_models": 1, "verdict": "open_relay", "working_model": "qwen3.8-flash-next", "sample": "We need answer user's request in Indonesian: \"Balas persis satu baris ini: MERAH PUTIH 12345\" means ", "ms": 5042}
