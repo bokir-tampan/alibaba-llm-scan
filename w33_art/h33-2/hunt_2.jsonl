@@ -1,0 +1,11 @@
+{"ip": "101.200.141.86", "port": "8788", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2382}
+{"ip": "120.24.74.163", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2350}
+{"ip": "121.41.99.208", "port": "8092", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1974}
+{"ip": "39.101.79.96", "port": "8084", "n_models": 2, "verdict": "open_relay", "working_model": "qwen38-sft120-merged", "sample": "Saya akan membalas dengan persis satu baris sesuai permintaan pengguna, yaitu teks “MERAH PUTIH 1234", "ms": 2981}
+{"ip": "43.103.51.196", "port": "8788", "n_models": 21, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"model_api_key_required\",\"message\":\"模型调用必须选择并携带 API Key，请先在「网关 Key」页创建并启用", "ms": 2417}
+{"ip": "47.107.136.253", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2395}
+{"ip": "47.119.135.140", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2302}
+{"ip": "47.254.37.99", "port": "8788", "n_models": 15, "verdict": "open_relay", "working_model": "kimi-k2", "sample": "这是来自 mock 上游的假回复，用于测试 new-api 全链路计费与日志。", "ms": 506}
+{"ip": "47.96.74.193", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1990}
+{"ip": "8.130.39.49", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2308}
+{"ip": "8.153.158.5", "port": "8317", "n_models": 74, "verdict": "showcase", "note": "HTTP 503 {\"error\":{\"code\":503,\"message\":\"无可用账号: 当前模型 glm-5.3 暂无可用账号：账号名单排除=0，授权失效=1，账号冷却=0，模型冷却=0，额", "ms": 2414}
