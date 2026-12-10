@@ -1,0 +1,13 @@
+{"ip": "101.200.158.22", "port": "8090", "n_models": 6, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"missing_token\",\"type\":\"authentication_error\"}}", "ms": 2306}
+{"ip": "114.55.211.144", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1767}
+{"ip": "120.26.93.48", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1736}
+{"ip": "121.41.99.208", "port": "8097", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 4063}
+{"ip": "139.196.195.156", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1970}
+{"ip": "39.96.23.116", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1894}
+{"ip": "47.102.37.16", "port": "8090", "n_models": 0, "verdict": "not_gateway", "title": "nannan goods"}
+{"ip": "47.112.6.185", "port": "8090", "n_models": 0, "verdict": "not_gateway", "title": "友太安 企业管理平台"}
+{"ip": "47.120.31.86", "port": "8090", "n_models": 2, "verdict": "showcase", "note": "content is error text: Billing or credits exhausted: HTTP 402: Insufficient Balance (request_id: 73ae1e", "ms": 11440}
+{"ip": "47.83.225.188", "port": "8099", "n_models": 7, "verdict": "open_relay", "working_model": "gpt-5.5", "sample": "12345", "ms": 3779}
+{"ip": "47.98.225.70", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 5321}
+{"ip": "8.131.95.101", "port": "8098", "n_models": 2, "verdict": "showcase", "note": "", "ms": 994}
+{"ip": "8.138.232.172", "port": "8100", "n_models": 17, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"缺少 API key: 请在 Authorization 头里带 `Bearer <key>`(配置见 README 的「准入 key」一", "ms": 2309}
