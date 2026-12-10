@@ -1,0 +1,11 @@
+{"ip": "101.132.46.65", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1979}
+{"ip": "120.24.224.46", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2058}
+{"ip": "121.41.99.208", "port": "8085", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2091}
+{"ip": "182.92.209.40", "port": "8085", "n_models": 12, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "HTTP 401 {\"code\":401,\"message\":\"未提供有效的 API Key\",\"data\":null}", "ms": 2655}
+{"ip": "39.97.235.247", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2125}
+{"ip": "47.106.21.58", "port": "8085", "n_models": 1, "verdict": "showcase", "note": "empty choices", "ms": 3139}
+{"ip": "47.117.26.158", "port": "8788", "n_models": 31, "verdict": "showcase", "note": "HTTP 429 {\"error\": {\"message\": \"upstream rate limit reached for this model; retry in 59s - {\\\"error", "ms": 3824}
+{"ip": "47.253.209.138", "port": "8317", "n_models": 0, "verdict": "not_gateway", "title": ""}
+{"ip": "47.96.65.184", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1979}
+{"ip": "8.130.120.45", "port": "8317", "n_models": 12, "verdict": "showcase", "note": "HTTP 0 timed out", "ms": 77009}
+{"ip": "8.148.212.61", "port": "8084", "n_models": 3, "verdict": "showcase", "note": "", "ms": 1094}
