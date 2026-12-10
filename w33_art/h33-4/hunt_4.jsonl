@@ -1,0 +1,11 @@
+{"ip": "101.201.148.159", "port": "8317", "n_models": 0, "verdict": "not_gateway", "title": ""}
+{"ip": "120.76.103.239", "port": "8792", "n_models": 13, "verdict": "open_relay", "working_model": "glm4:9b", "sample": "MERAH PUTIH 12345 - Motto Negara Indonesia: \"BHARAT NARAYANA\" (Penyembah Tuhan).", "ms": 6665}
+{"ip": "121.43.246.69", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1995}
+{"ip": "39.106.49.207", "port": "8084", "verdict": "closed"}
+{"ip": "47.101.172.94", "port": "8084", "n_models": 5, "verdict": "open_relay", "working_model": "gpt-4o", "sample": "Hello! How can I help you today?", "ms": 1542}
+{"ip": "47.112.193.150", "port": "8788", "n_models": 36, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"API Key 不正确：请在请求头携带 Authorization: Bearer <config.json 里的 apiKey>\",\"t", "ms": 3102}
+{"ip": "47.121.128.13", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2060}
+{"ip": "47.87.128.200", "port": "8085", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1152}
+{"ip": "47.97.156.111", "port": "8085", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1965}
+{"ip": "8.135.7.100", "port": "8085", "n_models": 0, "verdict": "not_gateway", "title": "Dash"}
+{"ip": "8.163.125.165", "port": "8084", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1933}
