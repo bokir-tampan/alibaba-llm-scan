@@ -1,0 +1,13 @@
+{"ip": "114.215.167.69", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2314}
+{"ip": "120.24.151.119", "port": "8100", "n_models": 3, "verdict": "showcase", "note": "", "ms": 1095}
+{"ip": "121.41.5.134", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1926}
+{"ip": "123.57.206.167", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2408}
+{"ip": "39.107.53.33", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1887}
+{"ip": "47.101.172.94", "port": "8097", "n_models": 5, "verdict": "open_relay", "working_model": "gpt-4o", "sample": "Hello! How can I help you today?", "ms": 1403}
+{"ip": "47.108.212.192", "port": "8090", "n_models": 2, "verdict": "showcase", "note": "HTTP 401 {\"error\":\"Unauthorized\"}", "ms": 2031}
+{"ip": "47.119.155.65", "port": "8083", "n_models": 1, "verdict": "showcase", "note": "HTTP 500 {\"error\":{\"code\":500,\"message\":\"the current context does not support logits computation. s", "ms": 1435}
+{"ip": "47.254.37.99", "port": "8790", "n_models": 15, "verdict": "open_relay", "working_model": "kimi-k2", "sample": "这是来自 mock 上游的假回复，用于测试 new-api 全链路计费与日志。", "ms": 120}
+{"ip": "47.96.224.7", "port": "8090", "n_models": 9, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "open_relay", "working_model": "qwen4:35b-a3b", "sample": "MERAH PUTIH 12345", "ms": 6206}
+{"ip": "8.130.24.27", "port": "8090", "n_models": 5, "verdict": "showcase", "note": "HTTP 0 timed out", "ms": 76794}
+{"ip": "8.135.38.17", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2036}
+{"ip": "8.219.102.107", "port": "8090", "n_models": 1, "verdict": "showcase", "note": "", "ms": 894}
