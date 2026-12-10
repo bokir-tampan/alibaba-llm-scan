@@ -1,0 +1,13 @@
+{"ip": "112.124.2.125", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2058}
+{"ip": "118.178.94.150", "port": "8790", "n_models": 1, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "", "ms": 1125}
+{"ip": "120.79.2.203", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2079}
+{"ip": "123.56.202.87", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2116}
+{"ip": "182.92.233.253", "port": "8090", "n_models": 10, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"code\":\"missing_token\",\"type\":\"authentication_error\"}}", "ms": 2556}
+{"ip": "47.101.157.246", "port": "8097", "n_models": 1, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"authentication_error\",\"code\":401}}", "ms": 1552}
+{"ip": "47.106.183.48", "port": "8090", "n_models": 82, "verdict": "showcase", "note": "HTTP 401 {\"error\":{\"message\":\"Unauthorized\"}}", "ms": 2453}
+{"ip": "47.114.37.32", "port": "8791", "n_models": 29, "verdict": "showcase", "note": "HTTP 401 {\"error\": {\"message\": \"无效令牌：本站已开启令牌校验，请在面板「令牌」页签发后用 Authorization: Bearer sk-relay-…\"}}", "ms": 2453}
+{"ip": "47.121.190.252", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2406}
+{"ip": "47.94.214.165", "port": "8791", "n_models": 16, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "open_relay", "working_model": "qwen:7b", "sample": "Putih Merah 12345", "ms": 13123}
+{"ip": "59.110.53.155", "port": "8083", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1328}
+{"ip": "8.134.144.202", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1991}
+{"ip": "8.148.243.8", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2052}
