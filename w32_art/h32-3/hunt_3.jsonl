@@ -1,0 +1,13 @@
+{"ip": "101.200.84.17", "port": "8099", "n_models": 2, "verdict": "showcase", "note": "", "ms": 1494}
+{"ip": "115.29.176.63", "port": "8099", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 5382}
+{"ip": "120.55.94.4", "port": "8100", "n_models": 1, "verdict": "open_relay", "working_model": "qwen3.5-9b", "sample": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: \"Balas persis satu baris ini: MERAH P", "ms": 12791}
+{"ip": "121.41.99.208", "port": "8099", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 3275}
+{"ip": "139.196.88.14", "port": "8090", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2122}
+{"ip": "39.97.241.186", "port": "8090", "n_models": 4, "verdict": "showcase", "note": "", "ms": 1353}
+{"ip": "47.103.93.188", "port": "8790", "n_models": 1, "verdict": "showcase", "note": "", "ms": 3836}
+{"ip": "47.113.179.2", "port": "8083", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2408}
+{"ip": "47.120.4.95", "port": "8100", "n_models": 5, "verdict": "showcase", "note": "", "ms": 1379}
+{"ip": "47.85.41.147", "port": "8090", "n_models": 8, "verdict": "showcase", "note": "HTTP 429 {\"error\":{\"message\":\"没有可用的 Opal Token，请求过于频繁，请稍后重试\",\"type\":\"rate_limit_error\",\"code\":\"rate", "ms": 180}
+{"ip": "47.98.238.29", "port": "8090", "n_models": 8, "verdict": "showcase", "note": "", "ms": 4312}
+{"ip": "8.133.225.164", "port": "8100", "n_models": 1, "verdict": "showcase", "note": "", "ms": 2288}
+{"ip": "8.140.254.18", "port": "8090", "n_models": 4, "verdict": "showcase", "note": "HTTP 404 ", "ms": 2623}

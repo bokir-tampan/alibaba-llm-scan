@@ -1,0 +1,1 @@
+{"host": "8.140.254.18:8090", "models_status": 200, "n": 4, "ids": ["claude-sonnet-4-6", "claude-opus-4-7", "deepseek-v4-flash", "deepseek-v4-pro"], "owners": [], "verdict": "wb_family", "matched_owners": [], "matched_models": ["deepseek-v4-flash", "deepseek-v4-pro"]}
